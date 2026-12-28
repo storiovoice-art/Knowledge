@@ -1,0 +1,11 @@
+Wissensatlas-Inhalte
+
+Diese Pakete spielst du in der App ein:
+Einstellungen > Wissenspaket aus Datei öffnen
+
+  erweiterung-1.json    neue Artikel, als Vorschlag zur Prüfung
+  beispiel-update.json  ergänzt den vorhandenen Artikel "Inflation"
+
+Bitte vorher die ZIP-Datei entpacken und eine der .json-Dateien wählen.
+Die App prüft jedes Paket. Bei einem Fehler bleibt dein Bestand unverändert.
+Merkliste, Notizen und Sammlungen bleiben erhalten.

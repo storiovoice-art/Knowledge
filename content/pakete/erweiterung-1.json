@@ -1,0 +1,1865 @@
+{
+  "schemaVersion": 1,
+  "packageId": "erweiterung-1",
+  "contentVersion": 1,
+  "title": "Erweiterung 1",
+  "description": "Elf neue Artikel als Vorschlag zur Prüfung: Wie politische Macht wechselt, Vom Stadtstaat zum Kaiserreich, dazu Plattentektonik, Zellteilung, Perspektive in der Malerei und englische Zeitungssprache.",
+  "language": "de",
+  "sources": [
+    {
+      "id": "P5",
+      "organization": "Bundeszentrale für politische Bildung",
+      "title": "Koalition. Handwörterbuch des politischen Systems",
+      "url": "https://www.bpb.de/kurz-knapp/lexika/handwoerterbuch-politisches-system/202048/koalition/",
+      "language": "de",
+      "shortLabel": "bpb Handwörterbuch",
+      "author": "Wichard Woyke",
+      "published": "2021",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "id": "P6",
+      "organization": "Bundeszentrale für politische Bildung",
+      "title": "Regierungsbildung",
+      "url": "https://www.bpb.de/themen/politisches-system/abdelkratie/337841/regierungsbildung/",
+      "language": "de",
+      "shortLabel": "bpb Regierungsbildung",
+      "author": "Oliver Kannenberg",
+      "published": "2021-08-16",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "id": "P7",
+      "organization": "Deutscher Bundestag",
+      "title": "Regieren ohne Mehrheit im Parlament",
+      "url": "https://www.bundestag.de/dokumente/textarchiv/2024/kw45-minderheitsregierung-1028778",
+      "language": "de",
+      "shortLabel": "Bundestag Textarchiv",
+      "published": "2024-11-25",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "id": "P8",
+      "organization": "Deutscher Bundestag",
+      "title": "Kanzlerwahl",
+      "url": "https://www.bundestag.de/services/glossar/kanzlerwahl-869700",
+      "language": "de",
+      "shortLabel": "Bundestag Glossar",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "id": "P9",
+      "organization": "Bundeszentrale für politische Bildung",
+      "title": "Minderheitsregierung. Das junge Politik-Lexikon",
+      "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320795/minderheitsregierung/",
+      "language": "de",
+      "shortLabel": "bpb Junges Lexikon",
+      "author": "Gerd Schneider, Christiane Toyka-Seid",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "id": "R3",
+      "organization": "Universität Hamburg, eManual Alte Geschichte",
+      "title": "Der Untergang der Römischen Republik",
+      "url": "https://emanualaltegeschichte.blogs.uni-hamburg.de/06-der-untergang-der-roemischen-republik/",
+      "language": "de",
+      "shortLabel": "Uni Hamburg: Republik",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "id": "R4",
+      "organization": "Universität Hamburg, eManual Alte Geschichte",
+      "title": "Augustus",
+      "url": "https://emanualaltegeschichte.blogs.uni-hamburg.de/01-augustus/",
+      "language": "de",
+      "shortLabel": "Uni Hamburg: Augustus",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "id": "R5",
+      "organization": "Universität Hamburg, eManual Alte Geschichte",
+      "title": "Caesars Tod. Sueton mit Kommentar",
+      "url": "https://emanualaltegeschichte.blogs.uni-hamburg.de/caesars-tod/",
+      "language": "de",
+      "shortLabel": "Uni Hamburg: Caesars Tod",
+      "locator": "Suet. Iul. 80-82 und Kommentar",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "id": "R6",
+      "organization": "Universität Hamburg, eManual Alte Geschichte",
+      "title": "Das Zeitalter der Ständekämpfe",
+      "url": "https://emanualaltegeschichte.blogs.uni-hamburg.de/02-das-zeitalter-der-staendekaempfe/",
+      "language": "de",
+      "shortLabel": "Uni Hamburg: Ständekämpfe",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "id": "R7",
+      "organization": "Universität Hamburg, eManual Alte Geschichte",
+      "title": "Sulla und das Zeitalter der Bürgerkriege",
+      "url": "https://emanualaltegeschichte.blogs.uni-hamburg.de/05-sulla-und-das-zeitalter-der-buergerkriege/",
+      "language": "de",
+      "shortLabel": "Uni Hamburg: Sulla",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "id": "R8",
+      "organization": "Universität Hamburg, eManual Alte Geschichte",
+      "title": "Octavian als Primus Inter Pares. Sueton mit Kommentar",
+      "url": "https://emanualaltegeschichte.blogs.uni-hamburg.de/octavian-als-primus-inter-pares/",
+      "language": "de",
+      "shortLabel": "Uni Hamburg: Octavian",
+      "locator": "Kommentar",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "id": "R9",
+      "organization": "Universität Hamburg, eManual Alte Geschichte",
+      "title": "Glossar: Senat",
+      "url": "https://emanualaltegeschichte.blogs.uni-hamburg.de/glossary/senat/",
+      "language": "de",
+      "shortLabel": "Uni Hamburg: Glossar Senat",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "id": "R10",
+      "organization": "Universität Hamburg, eManual Alte Geschichte",
+      "title": "Senatsumbau des Augustus. Cassius Dio mit Kommentar",
+      "url": "https://emanualaltegeschichte.blogs.uni-hamburg.de/senatsumbau-des-augustus/",
+      "language": "de",
+      "shortLabel": "Uni Hamburg: Senatsumbau",
+      "locator": "Cass. Dio 52, 42 und Kommentar",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "id": "R11",
+      "organization": "Universität Hamburg, eManual Alte Geschichte",
+      "title": "Die Schlacht bei Actium",
+      "url": "https://emanualaltegeschichte.blogs.uni-hamburg.de/die-schlacht-bei-actium/",
+      "language": "de",
+      "shortLabel": "Uni Hamburg: Actium",
+      "locator": "Kommentar",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "id": "T1",
+      "organization": "U.S. Geological Survey",
+      "title": "What is a tectonic plate?",
+      "url": "https://pubs.usgs.gov/gip/dynamic/tectonic.html",
+      "language": "en",
+      "shortLabel": "USGS: Platten",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "id": "T2",
+      "organization": "U.S. Geological Survey",
+      "title": "Understanding plate motions",
+      "url": "https://pubs.usgs.gov/gip/dynamic/understanding.html",
+      "language": "en",
+      "shortLabel": "USGS: Plattenbewegung",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "id": "Z1",
+      "organization": "National Human Genome Research Institute",
+      "title": "Mitosis",
+      "url": "https://www.genome.gov/genetics-glossary/Mitosis",
+      "language": "en",
+      "shortLabel": "NHGRI: Mitose",
+      "published": "2026-12-10",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "id": "Z2",
+      "organization": "National Human Genome Research Institute",
+      "title": "Meiosis",
+      "url": "https://www.genome.gov/genetics-glossary/Meiosis",
+      "language": "en",
+      "shortLabel": "NHGRI: Meiose",
+      "published": "2026-12-10",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "id": "V1",
+      "organization": "National Gallery, London",
+      "title": "Linear perspective",
+      "url": "https://www.nationalgallery.org.uk/paintings/glossary/linear-perspective",
+      "language": "en",
+      "shortLabel": "National Gallery: Perspektive",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "id": "V2",
+      "organization": "National Gallery, London",
+      "title": "Vanishing point",
+      "url": "https://www.nationalgallery.org.uk/paintings/glossary/vanishing-point",
+      "language": "en",
+      "shortLabel": "National Gallery: Fluchtpunkt",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "id": "V3",
+      "organization": "Tate",
+      "title": "Perspective",
+      "url": "https://www.tate.org.uk/art/art-terms/perspective",
+      "language": "en",
+      "shortLabel": "Tate",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "id": "E5",
+      "organization": "Merriam-Webster",
+      "title": "table",
+      "url": "https://www.merriam-webster.com/dictionary/table",
+      "language": "en",
+      "shortLabel": "Merriam-Webster: table",
+      "retrieved": "2026-12-28"
+    }
+  ],
+  "articles": [
+    {
+      "id": "koalition",
+      "revision": 1,
+      "title": "Koalition",
+      "question": "Warum kann eine kleine Partei in einer Koalition mehr erreichen, als ihr Wahlergebnis erwarten lässt?",
+      "type": "begriff",
+      "subject": "politik-recht",
+      "subtopics": [
+        "institutionen",
+        "parteien"
+      ],
+      "summary": [
+        {
+          "text": "Weil ohne sie womöglich die Mehrheit fehlt. In einer Koalition schließen sich Parteien oder ihre Fraktionen zusammen, um eine Regierung zu bilden und zu stützen. Ist der kleinere Partner dafür unverzichtbar, können seine Interessen stärker zählen als sein Stimmenanteil.",
+          "sources": [
+            "P5"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "id": "vertrag",
+          "heading": "Wie verbindlich ist ein Koalitionsvertrag?",
+          "depth": "zusammenhang",
+          "paragraphs": [
+            {
+              "text": "Nach der Wahl verhandeln mögliche Partner über gemeinsame Ziele, Gesetzesvorhaben und die Verteilung der Ministerien. Das Ergebnis halten sie im Koalitionsvertrag fest. Rechtlich bindet er nicht, und niemand kann ihn einklagen. Für Streitfälle richten die Partner einen Koalitionsausschuss ein. Dort sitzen ihre Spitzenleute, gleichen Konflikte aus und stimmen die Arbeit von Regierung und Parlament ab.",
+              "sources": [
+                "P5"
+              ]
+            },
+            {
+              "text": "Auch das Grundgesetz setzt Grenzen. Abgeordnete haben ein freies Mandat. Der Kanzler schlägt die Minister vor und bestimmt die Richtlinien der Politik. In der Praxis engen Absprachen zwischen den Partnern diese Rechte ein.",
+              "sources": [
+                "P5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "klein-gross",
+          "heading": "Was unterscheidet kleine und Große Koalitionen?",
+          "depth": "vertiefung",
+          "paragraphs": [
+            {
+              "text": "Meist verbindet sich die stärkste Fraktion mit einer kleineren. Eine kleine Koalition kann sich aber auch gegen die stärkste Fraktion bilden. Von 1969 bis 1982 regierten SPD und FDP in einer kleinen Koalition. Eine Große Koalition besteht dagegen aus den stärksten Fraktionen.",
+              "sources": [
+                "P5"
+              ]
+            },
+            {
+              "text": "Der Politikwissenschaftler Wichard Woyke hält Große Koalitionen für eine Ausnahme. Ein parlamentarisches System brauche nach seinem Verständnis eine starke Opposition. Gerechtfertigt sieht er sie vor allem in Krisen oder wenn keine andere Mehrheit möglich ist.",
+              "sources": [
+                "P5"
+              ],
+              "kind": "deutung"
+            }
+          ]
+        }
+      ],
+      "aliases": [
+        "Koalitionsvertrag",
+        "Große Koalition",
+        "Regierungskoalition"
+      ],
+      "tags": [
+        "Mehrheit",
+        "Fraktion",
+        "Koalitionsausschuss",
+        "Bundestag"
+      ],
+      "facets": {
+        "land": [
+          "Deutschland"
+        ],
+        "ebene": [
+          "Bund"
+        ],
+        "institution": [
+          "Bundestag",
+          "Bundesregierung"
+        ]
+      },
+      "periods": [],
+      "related": [
+        {
+          "articleId": "regierungsbildung",
+          "reason": "Wie aus einer Koalition eine Regierung wird"
+        },
+        {
+          "articleId": "minderheitsregierung",
+          "reason": "Was passiert, wenn die Mehrheit fehlt"
+        },
+        {
+          "articleId": "politics-und-policy",
+          "reason": "Englische Begriffe für Machtfrage und Sachfrage"
+        }
+      ],
+      "origin": "Erweiterung 1, KI-gestützt verfasst",
+      "contentAsOf": "2026-12-28",
+      "review": {
+        "date": "2026-12-28",
+        "method": "KI-gestützter Abgleich jedes Absatzes mit den genannten Quellen, noch nicht von einem Menschen freigegeben"
+      }
+    },
+    {
+      "id": "regierungsbildung",
+      "revision": 1,
+      "title": "Regierungsbildung",
+      "question": "Wer entscheidet nach einer Bundestagswahl, wer Kanzler wird?",
+      "type": "verfahren",
+      "subject": "politik-recht",
+      "subtopics": [
+        "institutionen",
+        "verfassungen"
+      ],
+      "summary": [
+        {
+          "text": "Die Abgeordneten des Bundestages. Der Bundespräsident schlägt jemanden vor, gewählt ist, wer die Mehrheit der Mitglieder des Bundestages bekommt. Weil selten eine Partei allein so viele Sitze hat, verhandeln die Parteien meist vorher über eine [[koalition|Koalition]].",
+          "sources": [
+            "P6",
+            "P8"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "id": "wahlgaenge",
+          "heading": "Was passiert, wenn der erste Wahlgang scheitert?",
+          "depth": "zusammenhang",
+          "paragraphs": [
+            {
+              "text": "Dann geht das Vorschlagsrecht auf den Bundestag über. Er hat 14 Tage Zeit, jemanden mit der Mehrheit seiner Mitglieder zu wählen. Gelingt das nicht, folgt unverzüglich ein weiterer Wahlgang. Jetzt genügen die meisten Stimmen.",
+              "sources": [
+                "P6"
+              ]
+            },
+            {
+              "text": "Wer dabei doch die Mehrheit der Mitglieder erreicht, muss ernannt werden. Bei weniger Stimmen entscheidet der Bundespräsident. Er kann die gewählte Person ernennen oder den Bundestag auflösen. So kann am Ende eine [[minderheitsregierung|Minderheitsregierung]] stehen.",
+              "sources": [
+                "P6",
+                "P7"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "minister",
+          "heading": "Wer sucht die Ministerinnen und Minister aus?",
+          "depth": "zusammenhang",
+          "paragraphs": [
+            {
+              "text": "Der Kanzler schlägt sie dem Bundespräsidenten vor, der sie ernennt. Der Bundestag stimmt nicht einzeln über sie ab. Die Regierung bleibt aber als Ganzes auf die Mehrheit im Parlament angewiesen. Welche Partei welches Ministerium besetzt, klärt meist schon der Koalitionsvertrag.",
+              "sources": [
+                "P6",
+                "P8"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "kandidaten",
+          "heading": "Sind Kanzlerkandidaten vorgeschrieben?",
+          "depth": "vertiefung",
+          "paragraphs": [
+            {
+              "text": "Nein, die Kandidatur ist eine Entscheidung der Parteien. Sie zeigt vor der Wahl, wen eine Partei ins Kanzleramt wählen will. Auf dem Stimmzettel wird trotzdem niemand direkt zum Kanzler gewählt.",
+              "sources": [
+                "P6"
+              ]
+            }
+          ]
+        }
+      ],
+      "aliases": [
+        "Kanzlerwahl",
+        "Bundeskanzlerwahl",
+        "Artikel 63 Grundgesetz",
+        "Art. 63 GG"
+      ],
+      "tags": [
+        "Bundestag",
+        "Bundespräsident",
+        "Kanzlermehrheit",
+        "Grundgesetz"
+      ],
+      "facets": {
+        "land": [
+          "Deutschland"
+        ],
+        "ebene": [
+          "Bund"
+        ],
+        "institution": [
+          "Bundestag",
+          "Bundeskanzler",
+          "Bundespräsident"
+        ]
+      },
+      "periods": [],
+      "related": [
+        {
+          "articleId": "konstruktives-misstrauensvotum",
+          "reason": "Der Wechsel mitten in der Wahlperiode"
+        },
+        {
+          "articleId": "koalition",
+          "reason": "Das Bündnis, das meist vorausgeht"
+        },
+        {
+          "articleId": "roemische-republik",
+          "reason": "Machtverteilung in einem ganz anderen System"
+        }
+      ],
+      "origin": "Erweiterung 1, KI-gestützt verfasst",
+      "contentAsOf": "2026-12-28",
+      "review": {
+        "date": "2026-12-28",
+        "method": "KI-gestützter Abgleich jedes Absatzes mit den genannten Quellen, noch nicht von einem Menschen freigegeben"
+      }
+    },
+    {
+      "id": "minderheitsregierung",
+      "revision": 1,
+      "title": "Minderheitsregierung",
+      "question": "Kann eine Regierung ohne eigene Mehrheit im Bundestag Gesetze durchsetzen?",
+      "type": "begriff",
+      "subject": "politik-recht",
+      "subtopics": [
+        "institutionen",
+        "politische-systeme"
+      ],
+      "summary": [
+        {
+          "text": "Ja, wenn sie für jedes Vorhaben genug Unterstützung findet. Für Beschlüsse reicht im Bundestag grundsätzlich die Mehrheit der abgegebenen Stimmen. Die Regierung braucht also Ja-Stimmen aus der Opposition oder muss einen Teil von ihr zur Enthaltung bewegen.",
+          "sources": [
+            "P7"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "id": "entstehung",
+          "heading": "Wie entsteht eine Minderheitsregierung?",
+          "depth": "zusammenhang",
+          "paragraphs": [
+            {
+              "text": "Oft zerbricht unterwegs ein Bündnis. Verlässt ein Partner die [[koalition|Koalition]], verliert die Regierung ihre Mehrheit, bleibt aber zunächst im Amt. Möglich ist sie auch am Anfang einer Wahlperiode. Im dritten Wahlgang der [[regierungsbildung|Kanzlerwahl]] können die meisten Stimmen genügen, wenn der Bundespräsident die gewählte Person ernennt.",
+              "sources": [
+                "P7"
+              ]
+            },
+            {
+              "text": "Das Amt ist dadurch nicht kleiner. Der Kanzler hat dieselben Rechte und Pflichten wie mit einer Mehrheit. Schwieriger wird die Durchsetzung, besonders beim Haushalt.",
+              "sources": [
+                "P7"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "duldung",
+          "heading": "Muss jede Abstimmung neu verhandelt werden?",
+          "depth": "zusammenhang",
+          "paragraphs": [
+            {
+              "text": "Nicht unbedingt. Eine Fraktion kann zusagen, die Regierung zu dulden oder sich bei bestimmten Vorlagen zu enthalten. Ohne solche Absprachen sucht die Regierung von Fall zu Fall Partner. Ein Vorhaben gelingt dann mit der einen Partei, das nächste mit einer anderen.",
+              "sources": [
+                "P7",
+                "P9"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bund",
+          "heading": "Gab es das im Bund schon?",
+          "depth": "vertiefung",
+          "paragraphs": [
+            {
+              "text": "Hier widersprechen sich gute Quellen. Das junge Politik-Lexikon der Bundeszentrale für politische Bildung schreibt, auf Bundesebene habe es bisher keine Minderheitsregierung gegeben. Der Bundestag nennt dagegen 1966 unter Ludwig Erhard und 1982 unter Helmut Schmidt, jeweils nach dem Ausscheiden der FDP-Minister. Beide dauerten nur wenige Wochen. Auch die Regierung von Olaf Scholz verlor 2024 mit dem Ausscheiden der FDP ihre Mehrheit.",
+              "sources": [
+                "P7",
+                "P9"
+              ]
+            },
+            {
+              "text": "Der Widerspruch hängt vermutlich am Begriff. Wer nur Regierungen zählt, die von Beginn an ohne Mehrheit antraten, kommt zu einem anderen Ergebnis als jemand, der kurze Übergangszeiten mitzählt.",
+              "sources": [
+                "P6",
+                "P7",
+                "P9"
+              ],
+              "kind": "deutung"
+            }
+          ]
+        }
+      ],
+      "aliases": [
+        "Regierung ohne Mehrheit",
+        "Tolerierung",
+        "Duldung"
+      ],
+      "tags": [
+        "Mehrheit",
+        "Opposition",
+        "Bundestag",
+        "Haushalt"
+      ],
+      "facets": {
+        "land": [
+          "Deutschland"
+        ],
+        "ebene": [
+          "Bund"
+        ],
+        "institution": [
+          "Bundestag",
+          "Bundesregierung"
+        ]
+      },
+      "periods": [],
+      "related": [
+        {
+          "articleId": "vertrauensfrage",
+          "reason": "Der Weg des Kanzlers, die eigene Mehrheit zu prüfen"
+        },
+        {
+          "articleId": "koalition",
+          "reason": "Das übliche Gegenmodell"
+        },
+        {
+          "articleId": "konstruktives-misstrauensvotum",
+          "reason": "Warum der Verlust der Mehrheit allein niemanden aus dem Amt bringt"
+        }
+      ],
+      "origin": "Erweiterung 1, KI-gestützt verfasst",
+      "contentAsOf": "2026-12-28",
+      "review": {
+        "date": "2026-12-28",
+        "method": "KI-gestützter Abgleich jedes Absatzes mit den genannten Quellen, noch nicht von einem Menschen freigegeben"
+      }
+    },
+    {
+      "id": "roemischer-senat",
+      "revision": 1,
+      "title": "Römischer Senat",
+      "question": "Konnte der römische Senat allein Gesetze beschließen?",
+      "type": "institution",
+      "subject": "geschichte",
+      "subtopics": [
+        "antike"
+      ],
+      "summary": [
+        {
+          "text": "Nein. Über Gesetze stimmten in der [[roemische-republik|Republik]] Volksversammlungen ab. Der Senat hatte trotzdem großes Gewicht: Er redete in der Außen-, Innen- und Finanzpolitik mit, und ein Gesetz von 339 v. Chr. zeigt, dass Vorlagen seine Zustimmung brauchten.",
+          "sources": [
+            "R6",
+            "R9"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "id": "zugang",
+          "heading": "Wer saß im Senat?",
+          "depth": "zusammenhang",
+          "paragraphs": [
+            {
+              "text": "Lange standen sich Patrizier, der alte Adel, und Plebejer gegenüber. Seit 312 v. Chr. sollten die Zensoren die Besten aus beiden Gruppen auswählen. Beide hatten nun Stimmrecht. Aus Patriziern und führenden plebejischen Familien wuchs so eine neue Oberschicht, die Nobilität. Wer dazugehören wollte, brauchte ein Mindestvermögen.",
+              "sources": [
+                "R6",
+                "R9"
+              ]
+            },
+            {
+              "text": "Die Volkstribunen bildeten ein Gegengewicht. Sie konnten Beschlüsse des Senats durch ihr Veto blockieren.",
+              "sources": [
+                "R6"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "groesse",
+          "heading": "Warum änderte sich die Zahl der Senatoren?",
+          "depth": "zusammenhang",
+          "paragraphs": [
+            {
+              "text": "Vor Sulla hatte der Senat etwa 300 Mitglieder. Als Diktator nahm Sulla Ritter auf und erhöhte die Zahl auf 600. In den Bürgerkriegen brachten Machthaber ihre Anhänger unter, bis es rund 1000 waren. [[augustus|Augustus]] entließ zunächst 190 Senatoren und verkleinerte das Gremium später wieder auf 600.",
+              "sources": [
+                "R4",
+                "R7",
+                "R9",
+                "R10"
+              ]
+            },
+            {
+              "text": "Die Mitgliederzahl zeigt deshalb auch, wer gerade Macht hatte. Wer den Senat besetzte, schuf sich dankbare Unterstützer.",
+              "sources": [
+                "R4",
+                "R10"
+              ],
+              "kind": "deutung"
+            }
+          ]
+        },
+        {
+          "id": "kaiserzeit",
+          "heading": "Verschwand der Senat mit den Kaisern?",
+          "depth": "vertiefung",
+          "paragraphs": [
+            {
+              "text": "Nein, er bestand bis in die ausgehende Spätantike. Augustus brauchte die Erfahrung der Senatoren, um das Reich zu verwalten. Sie bekamen viele Posten in Rom, Italien und den Provinzen. Der Wettbewerb der großen Familien ging weiter, nun aber unter der Aufsicht eines Einzelnen.",
+              "sources": [
+                "R4",
+                "R9"
+              ]
+            }
+          ]
+        }
+      ],
+      "aliases": [
+        "Senat",
+        "Senatoren",
+        "Senatus"
+      ],
+      "tags": [
+        "Patrizier",
+        "Plebejer",
+        "Nobilität",
+        "Volkstribun",
+        "Sulla"
+      ],
+      "facets": {
+        "historischer-staat": [
+          "Römische Republik",
+          "Römisches Kaiserreich"
+        ],
+        "heutige-region": [
+          "Italien"
+        ],
+        "kulturraum": [
+          "Mittelmeerraum"
+        ],
+        "herrschaftsform": [
+          "Republik",
+          "Monarchie"
+        ]
+      },
+      "periods": [
+        {
+          "start": {
+            "year": -339
+          },
+          "end": {
+            "year": -18
+          },
+          "label": "Von der Zustimmung zu Gesetzen bis zur Verkleinerung"
+        }
+      ],
+      "related": [
+        {
+          "articleId": "prinzipat",
+          "reason": "Wie der Senat blieb und trotzdem Macht verlor"
+        },
+        {
+          "articleId": "roemische-republik",
+          "reason": "Das Zusammenspiel mit Konsuln und Volksversammlungen"
+        },
+        {
+          "articleId": "koalition",
+          "reason": "Mehrheiten organisieren in einem heutigen Parlament"
+        }
+      ],
+      "origin": "Erweiterung 1, KI-gestützt verfasst",
+      "contentAsOf": "2026-12-28",
+      "review": {
+        "date": "2026-12-28",
+        "method": "KI-gestützter Abgleich jedes Absatzes mit den genannten Quellen, noch nicht von einem Menschen freigegeben"
+      }
+    },
+    {
+      "id": "caesar",
+      "revision": 1,
+      "title": "Gaius Iulius Caesar",
+      "question": "Warum wurde Caesar ermordet, obwohl er den Bürgerkrieg gewonnen hatte?",
+      "type": "person",
+      "subject": "geschichte",
+      "subtopics": [
+        "antike"
+      ],
+      "summary": [
+        {
+          "text": "Gerade weil er gewonnen hatte. Caesar war nun Diktator auf Lebenszeit und ließ den führenden Familien kaum noch Raum für ihren alten Wettbewerb um Ämter. Verschwörer aus dem Senatorenstand töteten ihn an den Iden des März 44 v. Chr. Die [[roemische-republik|Republik]] retteten sie damit nicht.",
+          "sources": [
+            "R3",
+            "R5"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "id": "aufstieg",
+          "heading": "Wie wurde Caesar so mächtig?",
+          "depth": "zusammenhang",
+          "paragraphs": [
+            {
+              "text": "60 v. Chr. verbündete er sich mit Pompeius und Crassus. Gemeinsam machten die drei Politik am [[roemischer-senat|Senat]] vorbei. Nach seinem Konsulat im Jahr 59 bekam Caesar ein Kommando in Gallien. Der folgende Krieg brachte ihm Ansehen und eigene Truppen und machte ihn zum Rivalen des Pompeius.",
+              "sources": [
+                "R3",
+                "R7"
+              ]
+            },
+            {
+              "text": "Als das Kommando auslief, wollte er sein Heer nicht aufgeben. Als Privatmann hätten ihm in Rom Anklagen gedroht. Er überschritt den Rubikon und marschierte auf Rom. Im Sommer 48 v. Chr. besiegte er Pompeius bei Pharsalos.",
+              "sources": [
+                "R3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "folgen",
+          "heading": "Warum rettete das Attentat die Republik nicht?",
+          "depth": "zusammenhang",
+          "paragraphs": [
+            {
+              "text": "Es hinterließ eine Lücke, um die neue Rivalen kämpften. Marcus Antonius und Caesars Adoptivsohn Octavian, der spätere [[augustus|Augustus]], beanspruchten beide sein Erbe. Mit Lepidus verfolgten sie die Attentäter. Danach begann der Machtkampf untereinander.",
+              "sources": [
+                "R3",
+                "R5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "worte",
+          "heading": "Sagte Caesar wirklich „Auch du, mein Sohn“?",
+          "depth": "vertiefung",
+          "paragraphs": [
+            {
+              "text": "Wahrscheinlich nicht. Der antike Biograf Sueton schreibt, Caesar habe nach dem ersten Stich nur gestöhnt. Den griechischen Satz an Brutus gibt er als Bericht anderer wieder. Der Kommentar der Universität Hamburg hält die überlieferten Aussprüche für unhistorisch.",
+              "sources": [
+                "R5"
+              ]
+            },
+            {
+              "text": "Auch bei der Zahl der Beteiligten gehen die Angaben auseinander. Sueton spricht von mehr als sechzig Verschwörern. Ein Podcast desselben Hamburger Lehrangebots nennt etwa dreißig, die Caesar ermordeten. Die Ernennung zum Diktator auf Lebenszeit setzt er ins Jahr 45.",
+              "sources": [
+                "R3",
+                "R5"
+              ]
+            }
+          ]
+        }
+      ],
+      "aliases": [
+        "Julius Caesar",
+        "Cäsar",
+        "Julius Cäsar",
+        "Gaius Julius Caesar"
+      ],
+      "tags": [
+        "Rubikon",
+        "Diktator",
+        "Pompeius",
+        "Iden des März",
+        "Brutus",
+        "Bürgerkrieg"
+      ],
+      "facets": {
+        "historischer-staat": [
+          "Römische Republik"
+        ],
+        "heutige-region": [
+          "Italien"
+        ],
+        "kulturraum": [
+          "Mittelmeerraum"
+        ],
+        "herrschaftsform": [
+          "Republik"
+        ]
+      },
+      "periods": [
+        {
+          "start": {
+            "year": -60
+          },
+          "end": {
+            "year": -44
+          },
+          "label": "Vom Bündnis mit Pompeius bis zum Attentat"
+        }
+      ],
+      "related": [
+        {
+          "articleId": "augustus",
+          "reason": "Sein Erbe zog aus dem Attentat eine Lehre"
+        },
+        {
+          "articleId": "napoleon-bonaparte",
+          "reason": "Auch hier wurde ein Amt auf Lebenszeit zur Vorstufe"
+        },
+        {
+          "articleId": "roemischer-senat",
+          "reason": "Wen Caesars Aufstieg entmachtete"
+        }
+      ],
+      "origin": "Erweiterung 1, KI-gestützt verfasst",
+      "contentAsOf": "2026-12-28",
+      "review": {
+        "date": "2026-12-28",
+        "method": "KI-gestützter Abgleich jedes Absatzes mit den genannten Quellen, noch nicht von einem Menschen freigegeben"
+      }
+    },
+    {
+      "id": "augustus",
+      "revision": 1,
+      "title": "Augustus",
+      "question": "Warum nannte sich Augustus nicht König?",
+      "type": "person",
+      "subject": "geschichte",
+      "subtopics": [
+        "antike"
+      ],
+      "summary": [
+        {
+          "text": "Weil offene Alleinherrschaft gefährlich war. Das hatte ihm der Mord an seinem Adoptivvater [[caesar|Caesar]] gezeigt. Octavian, wie er vorher hieß, nannte sich princeps, erster Mann im Staat. Die alten Ämter blieben bestehen, während er die Truppen kontrollierte.",
+          "sources": [
+            "R4",
+            "R8"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "id": "aufstieg",
+          "heading": "Wie kam Octavian an die Macht?",
+          "depth": "zusammenhang",
+          "paragraphs": [
+            {
+              "text": "In Caesars Todesjahr war er 19 Jahre alt und ohne militärische Erfahrung. 43 v. Chr. verbündete er sich mit Marcus Antonius und Lepidus. Die drei ließen politische Gegner auf Todeslisten setzen. Etwa 300 Senatoren und 2000 Ritter starben. Später schaltete Octavian Lepidus aus und besiegte 31 v. Chr. Antonius und Kleopatra bei Actium.",
+              "sources": [
+                "R3",
+                "R11"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "staatsakt",
+          "heading": "Was geschah im Januar 27 v. Chr.?",
+          "depth": "zusammenhang",
+          "paragraphs": [
+            {
+              "text": "Am 13. Januar gab Octavian im [[roemischer-senat|Senat]] feierlich alle Sondervollmachten zurück. Die Senatoren baten ihn, Verantwortung zu behalten. Er übernahm für zehn Jahre den Befehl über mehrere Provinzen, darunter jene, in denen Truppen standen. Drei Tage später erhielt er den Namen Augustus, der Erhabene.",
+              "sources": [
+                "R4"
+              ]
+            },
+            {
+              "text": "Die Szene war vermutlich lange vorbereitet. Offiziell war die Republik wiederhergestellt. Tatsächlich begann eine neue Ordnung, der [[prinzipat|Prinzipat]].",
+              "sources": [
+                "R4"
+              ],
+              "kind": "deutung"
+            }
+          ]
+        },
+        {
+          "id": "bilanz",
+          "heading": "Friedensbringer oder Militärdiktator?",
+          "depth": "vertiefung",
+          "paragraphs": [
+            {
+              "text": "Für beides gibt es Gründe. Augustus beendete die Bürgerkriege, verkleinerte das Heer und versorgte entlassene Soldaten mit Geld oder Land. Seine Macht beruhte aber auf Gewalt und einer ihm ergebenen Armee. Der Hamburger Podcast hält deshalb auch das Wort Militärdiktatur für vertretbar.",
+              "sources": [
+                "R4"
+              ],
+              "kind": "deutung"
+            }
+          ]
+        }
+      ],
+      "aliases": [
+        "Octavian",
+        "Oktavian",
+        "Kaiser Augustus",
+        "Gaius Octavius"
+      ],
+      "tags": [
+        "Kaiser",
+        "Princeps",
+        "Actium",
+        "Marcus Antonius",
+        "Kleopatra",
+        "Pax Augusta"
+      ],
+      "facets": {
+        "historischer-staat": [
+          "Römische Republik",
+          "Römisches Kaiserreich"
+        ],
+        "heutige-region": [
+          "Italien"
+        ],
+        "kulturraum": [
+          "Mittelmeerraum"
+        ],
+        "herrschaftsform": [
+          "Monarchie"
+        ]
+      },
+      "periods": [
+        {
+          "start": {
+            "year": -44
+          },
+          "end": {
+            "year": -23
+          },
+          "label": "Von Caesars Tod bis zur Neuordnung seiner Vollmachten"
+        }
+      ],
+      "related": [
+        {
+          "articleId": "prinzipat",
+          "reason": "Die Ordnung, die er hinterließ"
+        },
+        {
+          "articleId": "caesar",
+          "reason": "Das warnende Beispiel"
+        },
+        {
+          "articleId": "hellenismus",
+          "reason": "Mit Ägypten fiel das Reich der Ptolemäer an Rom"
+        }
+      ],
+      "origin": "Erweiterung 1, KI-gestützt verfasst",
+      "contentAsOf": "2026-12-28",
+      "review": {
+        "date": "2026-12-28",
+        "method": "KI-gestützter Abgleich jedes Absatzes mit den genannten Quellen, noch nicht von einem Menschen freigegeben"
+      }
+    },
+    {
+      "id": "prinzipat",
+      "revision": 1,
+      "title": "Prinzipat",
+      "question": "War Rom nach 27 v. Chr. noch eine Republik?",
+      "type": "begriff",
+      "subject": "geschichte",
+      "subtopics": [
+        "antike"
+      ],
+      "summary": [
+        {
+          "text": "Dem Namen nach ja, der Macht nach nein. Senat und Ämter bestanden weiter. Über die Legionen verfügte aber dauerhaft ein Einzelner, der princeps. Von diesem Wort hat die Ordnung ihren Namen.",
+          "sources": [
+            "R4",
+            "R8"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "id": "vollmachten",
+          "heading": "Worauf stützte sich der princeps?",
+          "depth": "zusammenhang",
+          "paragraphs": [
+            {
+              "text": "Er bündelte Befugnisse, die früher auf mehrere Ämter verteilt waren. [[augustus|Augustus]] hatte zunächst jedes Jahr das Konsulat inne. Das widersprach der Tradition. 23 v. Chr. gab er es ab und erhielt auf Lebenszeit die Amtsgewalt eines Volkstribuns. Damit konnte er gegen Amtsträger einschreiten, Gesetze anstoßen und den [[roemischer-senat|Senat]] einberufen.",
+              "sources": [
+                "R4"
+              ]
+            },
+            {
+              "text": "Hinzu kam ein militärischer Oberbefehl. Ob er rechtlich so umfassend war, wie es der moderne Begriff „imperium proconsulare maius“ nahelegt, ist in der Forschung umstritten.",
+              "sources": [
+                "R4"
+              ],
+              "kind": "offen"
+            }
+          ]
+        },
+        {
+          "id": "mitmachen",
+          "heading": "Warum machten die alten Eliten mit?",
+          "depth": "zusammenhang",
+          "paragraphs": [
+            {
+              "text": "Die Bürgerkriege hatten viele Familien ausgelöscht. Die Überlebenden bekamen Rang, Aufgaben und Karrieren. Ämter wurden weiter vergeben, manche besetzte der princeps selbst, und gegen seinen Willen kam niemand hinein. Vielen galt das als annehmbarer Preis für das Ende des Blutvergießens.",
+              "sources": [
+                "R3",
+                "R4",
+                "R8"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dauer",
+          "heading": "War das alles von Anfang an geplant?",
+          "depth": "vertiefung",
+          "paragraphs": [
+            {
+              "text": "Nach Ansicht des Hamburger Podcasts nicht. Augustus habe die neue Ordnung über Jahrzehnte entwickelt und an Probleme angepasst. Die meisten seiner Regelungen blieben bis ins 3. Jahrhundert n. Chr. in Kraft.",
+              "sources": [
+                "R4"
+              ],
+              "kind": "deutung"
+            }
+          ]
+        }
+      ],
+      "aliases": [
+        "Principat",
+        "Princeps",
+        "Römische Kaiserzeit"
+      ],
+      "tags": [
+        "Kaiserreich",
+        "Tribunizische Gewalt",
+        "Alleinherrschaft",
+        "Legionen"
+      ],
+      "facets": {
+        "historischer-staat": [
+          "Römisches Kaiserreich"
+        ],
+        "heutige-region": [
+          "Italien"
+        ],
+        "kulturraum": [
+          "Mittelmeerraum"
+        ],
+        "herrschaftsform": [
+          "Monarchie"
+        ]
+      },
+      "periods": [
+        {
+          "start": {
+            "year": -27
+          },
+          "end": {
+            "year": -18
+          },
+          "label": "Ausbau der neuen Ordnung unter Augustus"
+        }
+      ],
+      "related": [
+        {
+          "articleId": "augustus",
+          "reason": "Der Mann, auf den die Ordnung zugeschnitten war"
+        },
+        {
+          "articleId": "roemische-republik",
+          "reason": "Das Vorbild, dessen Formen erhalten blieben"
+        },
+        {
+          "articleId": "regierungsbildung",
+          "reason": "Wie heute formale Regeln Macht verteilen und begrenzen"
+        }
+      ],
+      "origin": "Erweiterung 1, KI-gestützt verfasst",
+      "contentAsOf": "2026-12-28",
+      "review": {
+        "date": "2026-12-28",
+        "method": "KI-gestützter Abgleich jedes Absatzes mit den genannten Quellen, noch nicht von einem Menschen freigegeben"
+      }
+    },
+    {
+      "id": "plattentektonik",
+      "revision": 1,
+      "title": "Plattentektonik",
+      "question": "Wird der Atlantik breiter?",
+      "type": "prozess",
+      "subject": "geografie-astronomie",
+      "subtopics": [
+        "erde",
+        "landschaften"
+      ],
+      "summary": [
+        {
+          "text": "Ja, am Mittelatlantischen Rücken im Schnitt um etwa 2,5 Zentimeter pro Jahr. Dort rücken Platten der Erde auseinander, und aufsteigendes Magma bildet neue Kruste. In einer Million Jahren ergibt das rund 25 Kilometer.",
+          "sources": [
+            "T2"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "id": "grenzen",
+          "heading": "Was geschieht an den Plattengrenzen?",
+          "depth": "zusammenhang",
+          "paragraphs": [
+            {
+              "text": "Eine Platte ist ein riesiges, unregelmäßig geformtes Stück aus festem Gestein. Die meisten tragen Kontinente und Meeresboden zugleich. An ihren Rändern häufen sich Erdbeben und Vulkane.",
+              "sources": [
+                "T1",
+                "T2"
+              ]
+            },
+            {
+              "text": "Drei Bewegungen sind klar zu unterscheiden. Platten entfernen sich voneinander, wie in Island. Sie bewegen sich aufeinander zu. Oder sie gleiten seitlich aneinander vorbei, wie an der San-Andreas-Verwerfung in Kalifornien. Manche Grenzen sind breite Zonen ohne klare Linie, etwa im Mittelmeer- und Alpenraum.",
+              "sources": [
+                "T2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "gebirge",
+          "heading": "Warum entstehen manchmal Gebirge und manchmal Tiefseegräben?",
+          "depth": "zusammenhang",
+          "paragraphs": [
+            {
+              "text": "Das hängt vom Gestein ab. Ozeanische Kruste ist dichter und kann unter eine andere Platte abtauchen. So entsteht vor Südamerika ein Tiefseegraben, während sich die Anden heben. Treffen zwei Kontinente aufeinander, sind beide zu leicht zum Abtauchen. Die Kruste wird gestaucht und nach oben gedrückt. Indien und Asien stießen vor etwa 50 Millionen Jahren zusammen. Daraus entstand der Himalaja.",
+              "sources": [
+                "T1",
+                "T2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "messung",
+          "heading": "Woher weiß man, wie schnell sich Platten bewegen?",
+          "depth": "vertiefung",
+          "paragraphs": [
+            {
+              "text": "Satellitenmessungen zeigen die heutige Bewegung. Für die Vergangenheit hilft der Meeresboden. Sein Gestein hat Umkehrungen des Erdmagnetfelds aufgezeichnet. Aus der Breite der Streifen und ihrem Alter lässt sich das Tempo berechnen. Es reicht von weniger als 2,5 bis über 15 Zentimeter pro Jahr.",
+              "sources": [
+                "T2"
+              ]
+            },
+            {
+              "text": "Ungeklärt nennt die Quelle, woraus das Magma über abtauchenden Platten genau stammt: aus der abtauchenden Platte, aus der darüberliegenden oder aus beiden. Die Darstellung ist ein älteres Lehrwerk. Neuere Forschung kann hier weiter sein.",
+              "sources": [
+                "T2"
+              ],
+              "kind": "offen"
+            }
+          ]
+        }
+      ],
+      "aliases": [
+        "Kontinentaldrift",
+        "Plate tectonics",
+        "Erdplatten",
+        "Kontinentalverschiebung"
+      ],
+      "tags": [
+        "Erdbeben",
+        "Vulkan",
+        "Himalaja",
+        "Subduktion",
+        "Mittelatlantischer Rücken",
+        "Island"
+      ],
+      "facets": {
+        "himmelskoerper": [
+          "Erde"
+        ]
+      },
+      "periods": [],
+      "related": [
+        {
+          "articleId": "jahreszeiten",
+          "reason": "Eine andere Bewegung der Erde, die wir im Alltag spüren"
+        },
+        {
+          "articleId": "natuerliche-selektion",
+          "reason": "Noch ein langsamer Vorgang mit großen Folgen"
+        }
+      ],
+      "origin": "Erweiterung 1, KI-gestützt verfasst",
+      "contentAsOf": "2026-12-28",
+      "review": {
+        "date": "2026-12-28",
+        "method": "KI-gestützter Abgleich jedes Absatzes mit den genannten Quellen, noch nicht von einem Menschen freigegeben"
+      }
+    },
+    {
+      "id": "zellteilung",
+      "revision": 1,
+      "title": "Zellteilung",
+      "question": "Warum hat eine Eizelle nur halb so viele Chromosomen wie eine Körperzelle?",
+      "type": "prozess",
+      "subject": "biologie",
+      "subtopics": [
+        "zelle",
+        "genetik"
+      ],
+      "summary": [
+        {
+          "text": "Damit die Zahl nach der Befruchtung wieder stimmt. Menschliche Ei- und Samenzellen haben je 23 Chromosomen. Zusammen ergeben sie 46, so viele wie fast jede andere Zelle des Körpers.",
+          "sources": [
+            "Z2"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "id": "zwei-wege",
+          "heading": "Was ist der Unterschied zwischen Mitose und Meiose?",
+          "depth": "zusammenhang",
+          "paragraphs": [
+            {
+              "text": "Bei der Mitose kopiert eine Zelle ihre Chromosomen und verteilt sie auf zwei gleiche Zellkerne. Meist teilt sich danach die ganze Zelle. Es entstehen zwei Tochterzellen mit demselben Erbgut.",
+              "sources": [
+                "Z1"
+              ]
+            },
+            {
+              "text": "Die Meiose bildet Ei- und Samenzellen. Eine Zelle mit doppeltem Chromosomensatz teilt sich dabei zweimal. Am Ende stehen vier Zellen mit einfachem Satz.",
+              "sources": [
+                "Z2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fehler",
+          "heading": "Was passiert, wenn dabei etwas schiefgeht?",
+          "depth": "zusammenhang",
+          "paragraphs": [
+            {
+              "text": "Jede Tochterzelle braucht genau eine Kopie von jedem Chromosom. Zellen haben Mechanismen, die Kopieren und Verteilen sehr zuverlässig machen. Selten kommt es trotzdem zu Fehlern. Zu viele oder zu wenige Chromosomen können die Arbeit einer Zelle erheblich stören.",
+              "sources": [
+                "Z1",
+                "Z2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "merkbild",
+          "heading": "Ein Bild zum Merken",
+          "depth": "vertiefung",
+          "paragraphs": [
+            {
+              "text": "Stell dir die Chromosomen als Seiten einer Anleitung vor. Bei der Mitose wird jede Seite einmal kopiert, und beide Empfänger bekommen die vollständige Anleitung. Das Bild stammt aus dem Glossar des US-Genomforschungsinstituts.",
+              "sources": [
+                "Z1"
+              ],
+              "kind": "beispiel"
+            }
+          ]
+        }
+      ],
+      "aliases": [
+        "Mitose",
+        "Meiose",
+        "Mitosis",
+        "Meiosis",
+        "Reifeteilung"
+      ],
+      "tags": [
+        "Chromosomen",
+        "Eizelle",
+        "Samenzelle",
+        "Erbgut",
+        "Zellkern"
+      ],
+      "facets": {
+        "organismus": [
+          "Menschen"
+        ],
+        "organisationsebene": [
+          "Zelle"
+        ]
+      },
+      "periods": [],
+      "related": [
+        {
+          "articleId": "natuerliche-selektion",
+          "reason": "Was mit erblichen Unterschieden in einer Population geschieht"
+        }
+      ],
+      "origin": "Erweiterung 1, KI-gestützt verfasst",
+      "contentAsOf": "2026-12-28",
+      "review": {
+        "date": "2026-12-28",
+        "method": "KI-gestützter Abgleich jedes Absatzes mit den genannten Quellen, noch nicht von einem Menschen freigegeben"
+      }
+    },
+    {
+      "id": "perspektive-malerei",
+      "revision": 1,
+      "title": "Perspektive in der Malerei",
+      "question": "Wie bringt ein Gemälde Tiefe auf eine flache Wand?",
+      "type": "verfahren",
+      "subject": "kunst-kultur",
+      "subtopics": [
+        "epochen-stile",
+        "werke"
+      ],
+      "summary": [
+        {
+          "text": "Mit einer Regel, die das Auge täuscht. Linien, die in Wirklichkeit parallel in die Ferne laufen, werden so gemalt, dass sie auf einen Punkt am Horizont zustreben. Dieser Punkt heißt Fluchtpunkt.",
+          "sources": [
+            "V1",
+            "V2",
+            "V3"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "id": "sehen",
+          "heading": "Warum funktioniert das?",
+          "depth": "zusammenhang",
+          "paragraphs": [
+            {
+              "text": "Es ahmt einen Seheindruck nach. Die Ränder einer Straße scheinen sich in der Ferne zu nähern, obwohl sie gleich weit auseinanderbleiben. Außerdem wirken entfernte Dinge kleiner. Mit der Zentral- oder Linearperspektive ließ sich berechnen, wie groß etwas im Bild sein muss.",
+              "sources": [
+                "V3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ursprung",
+          "heading": "Wer hat die Regel gefunden?",
+          "depth": "zusammenhang",
+          "paragraphs": [
+            {
+              "text": "Sie entstand im frühen 15. Jahrhundert in Italien. Die Tate nennt den Maler Paolo Uccello als denjenigen, der sie zuerst ausbaute. Die National Gallery hebt Leon Battista Alberti hervor, dessen Schrift „Über die Malerei“ von 1435 das bekannteste System beschreibt. Beides passt zusammen: Der eine erprobte sie im Bild, der andere hielt sie als Lehre fest.",
+              "sources": [
+                "V1",
+                "V3"
+              ],
+              "kind": "deutung"
+            }
+          ]
+        },
+        {
+          "id": "luft",
+          "heading": "Geht es auch ohne Linien?",
+          "depth": "vertiefung",
+          "paragraphs": [
+            {
+              "text": "Ja, mit Farbe und Helligkeit. Weil die Luft in der Ferne bläulicher erscheint, malt man entfernte Berge blauer. Das heißt Luftperspektive. Spätere Bilder nutzen auch mehrere Fluchtpunkte statt eines einzigen.",
+              "sources": [
+                "V1",
+                "V3"
+              ]
+            }
+          ]
+        }
+      ],
+      "aliases": [
+        "Zentralperspektive",
+        "Linearperspektive",
+        "Fluchtpunkt",
+        "Luftperspektive",
+        "Linear perspective"
+      ],
+      "tags": [
+        "Renaissance",
+        "Alberti",
+        "Uccello",
+        "Horizont",
+        "Raum"
+      ],
+      "facets": {
+        "heutige-region": [
+          "Italien"
+        ],
+        "technik": [
+          "Malerei"
+        ],
+        "werktyp": [
+          "Gemälde"
+        ]
+      },
+      "periods": [
+        {
+          "start": {
+            "year": 1400
+          },
+          "end": {
+            "year": 1435
+          },
+          "label": "Frühes 15. Jahrhundert bis Albertis Schrift"
+        }
+      ],
+      "related": [
+        {
+          "articleId": "impressionismus",
+          "reason": "Als Licht und Farbe wichtiger wurden als die Konstruktion"
+        },
+        {
+          "articleId": "claude-monet",
+          "reason": "Ein Motiv immer wieder bei anderem Licht"
+        },
+        {
+          "articleId": "jahreszeiten",
+          "reason": "Auch hier hilft ein Wechsel des Blickpunkts"
+        }
+      ],
+      "origin": "Erweiterung 1, KI-gestützt verfasst",
+      "contentAsOf": "2026-12-28",
+      "review": {
+        "date": "2026-12-28",
+        "method": "KI-gestützter Abgleich jedes Absatzes mit den genannten Quellen, noch nicht von einem Menschen freigegeben"
+      }
+    },
+    {
+      "id": "to-table",
+      "revision": 1,
+      "title": "To table",
+      "question": "Wurde der Antrag vorgelegt oder vertagt?",
+      "type": "wort",
+      "subject": "englisch",
+      "subtopics": [
+        "politik-medien",
+        "bedeutungsnuancen"
+      ],
+      "summary": [
+        {
+          "text": "Das hängt vom Land ab. Im britischen Englisch heißt „to table a motion“, einen Antrag auf die Tagesordnung zu setzen. Im amerikanischen Englisch bedeutet es, ihn auf unbestimmte Zeit nicht weiter zu beraten.",
+          "sources": [
+            "E5"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "id": "lesen",
+          "heading": "Woran erkennst du, was gemeint ist?",
+          "depth": "zusammenhang",
+          "paragraphs": [
+            {
+              "text": "Achte zuerst auf das Parlament. Geht es um das House of Commons, wird über den Antrag bald gesprochen. Geht es um den US-Kongress, liegt er vorerst auf Eis.",
+              "sources": [
+                "E5"
+              ],
+              "kind": "beispiel"
+            },
+            {
+              "text": "Hilfreich sind auch Nachbarwörter. „Tabled for debate“ weist auf eine geplante Aussprache hin. „Tabled indefinitely“ spricht für das Vertagen.",
+              "sources": [
+                "E5"
+              ],
+              "kind": "beispiel"
+            }
+          ]
+        },
+        {
+          "id": "uebersetzen",
+          "heading": "Wie übersetzt man es sicher?",
+          "depth": "vertiefung",
+          "paragraphs": [
+            {
+              "text": "Nimm auf Deutsch ein eindeutiges Verb: „einbringen“ oder „auf die Tagesordnung setzen“ für die britische, „vertagen“ oder „zurückstellen“ für die amerikanische Bedeutung. „Auf den Tisch legen“ bleibt ungenau, weil der Satz dann nicht sagt, ob beraten wird.",
+              "sources": [
+                "E5"
+              ],
+              "kind": "beispiel"
+            }
+          ]
+        }
+      ],
+      "aliases": [
+        "table a motion",
+        "tabled",
+        "table"
+      ],
+      "tags": [
+        "Parlament",
+        "Antrag",
+        "Nachrichtenenglisch",
+        "Britisches Englisch",
+        "Amerikanisches Englisch"
+      ],
+      "facets": {
+        "wortart": [
+          "Verb"
+        ],
+        "fachgebiet": [
+          "Politik"
+        ]
+      },
+      "periods": [],
+      "related": [
+        {
+          "articleId": "politics-und-policy",
+          "reason": "Noch ein Wortpaar aus politischen Nachrichten"
+        },
+        {
+          "articleId": "eventually",
+          "reason": "Ein falscher Freund, der Sätze umkehrt"
+        },
+        {
+          "articleId": "minderheitsregierung",
+          "reason": "Wo es auf einzelne Anträge und Mehrheiten ankommt"
+        }
+      ],
+      "origin": "Erweiterung 1, KI-gestützt verfasst",
+      "contentAsOf": "2026-12-28",
+      "review": {
+        "date": "2026-12-28",
+        "method": "KI-gestützter Abgleich jedes Absatzes mit den genannten Quellen, noch nicht von einem Menschen freigegeben"
+      }
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "koalition-minderheitsregierung",
+      "title": "Koalitionsregierung und Minderheitsregierung",
+      "question": "Woher kommt die Mehrheit für ein Gesetz?",
+      "left": {
+        "label": "Koalition",
+        "articleId": "koalition"
+      },
+      "right": {
+        "label": "Minderheitsregierung",
+        "articleId": "minderheitsregierung"
+      },
+      "rows": [
+        {
+          "aspect": "Wer trägt die Regierung?",
+          "left": {
+            "text": "Mehrere Parteien oder Fraktionen, die sich dafür zusammenschließen.",
+            "sources": [
+              "P5"
+            ]
+          },
+          "right": {
+            "text": "Eine oder mehrere Fraktionen ohne absolute Mehrheit im Parlament.",
+            "sources": [
+              "P7"
+            ]
+          }
+        },
+        {
+          "aspect": "Woher kommen die Stimmen?",
+          "left": {
+            "text": "In der Regel aus den eigenen Reihen des Bündnisses.",
+            "sources": [
+              "P5",
+              "P6"
+            ]
+          },
+          "right": {
+            "text": "Zusätzlich aus der Opposition, oder ein Teil von ihr enthält sich.",
+            "sources": [
+              "P7"
+            ]
+          }
+        },
+        {
+          "aspect": "Was wird vereinbart?",
+          "left": {
+            "text": "Meist ein Koalitionsvertrag über Ziele und Ämter. Er ist rechtlich nicht bindend.",
+            "sources": [
+              "P5"
+            ]
+          },
+          "right": {
+            "text": "Möglich ist eine Absprache zur Duldung oder zu einzelnen Enthaltungen.",
+            "sources": [
+              "P7"
+            ]
+          }
+        },
+        {
+          "aspect": "Wie lange hält sie?",
+          "left": {
+            "text": "In der Regel ist sie für eine Legislaturperiode geschlossen.",
+            "sources": [
+              "P5"
+            ]
+          },
+          "right": {
+            "text": "Im Bund dauerten die Fälle von 1966 und 1982 nur wenige Wochen.",
+            "sources": [
+              "P7"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "caesar-augustus",
+      "title": "Caesar und Augustus",
+      "question": "Warum hielt sich der eine und der andere nicht?",
+      "left": {
+        "label": "Caesar",
+        "articleId": "caesar"
+      },
+      "right": {
+        "label": "Augustus",
+        "articleId": "augustus"
+      },
+      "rows": [
+        {
+          "aspect": "Wie nannte er seine Stellung?",
+          "left": {
+            "text": "Diktator auf Lebenszeit.",
+            "sources": [
+              "R3",
+              "R5"
+            ]
+          },
+          "right": {
+            "text": "Princeps, erster Mann im Staat. Die Diktatur auf Lebenszeit nahm er nicht an.",
+            "sources": [
+              "R4",
+              "R8"
+            ]
+          }
+        },
+        {
+          "aspect": "Wie ging er mit dem Senat um?",
+          "left": {
+            "text": "Er füllte ihn mit Anhängern und nahm auf die alten Familien wenig Rücksicht.",
+            "sources": [
+              "R3",
+              "R5"
+            ]
+          },
+          "right": {
+            "text": "Er entfernte Gegner, gab den übrigen Senatoren aber Rang und Aufgaben.",
+            "sources": [
+              "R4",
+              "R10"
+            ]
+          }
+        },
+        {
+          "aspect": "Worauf beruhte die Macht?",
+          "left": {
+            "text": "Auf dem Sieg im Bürgerkrieg und der Treue seiner Soldaten.",
+            "sources": [
+              "R3"
+            ]
+          },
+          "right": {
+            "text": "Auf dem Befehl über die Truppen, auf Vermögen und einer großen Anhängerschaft.",
+            "sources": [
+              "R4"
+            ]
+          }
+        },
+        {
+          "aspect": "Wie endete es?",
+          "left": {
+            "text": "Mit dem Attentat 44 v. Chr.",
+            "sources": [
+              "R3",
+              "R5"
+            ]
+          },
+          "right": {
+            "text": "Seine Ordnung prägte Rom bis ins 3. Jahrhundert n. Chr.",
+            "sources": [
+              "R4"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "mitose-meiose",
+      "title": "Mitose und Meiose",
+      "question": "Zwei Wege der Zellteilung",
+      "left": {
+        "label": "Mitose",
+        "articleId": "zellteilung"
+      },
+      "right": {
+        "label": "Meiose",
+        "articleId": "zellteilung"
+      },
+      "rows": [
+        {
+          "aspect": "Wofür?",
+          "left": {
+            "text": "Für neue Zellen mit gleichem Erbgut.",
+            "sources": [
+              "Z1"
+            ]
+          },
+          "right": {
+            "text": "Für Ei- und Samenzellen.",
+            "sources": [
+              "Z2"
+            ]
+          }
+        },
+        {
+          "aspect": "Wie viele Zellen entstehen?",
+          "left": {
+            "text": "Meist zwei.",
+            "sources": [
+              "Z1"
+            ]
+          },
+          "right": {
+            "text": "Vier, nach zwei Teilungen.",
+            "sources": [
+              "Z2"
+            ]
+          }
+        },
+        {
+          "aspect": "Wie viele Chromosomen beim Menschen?",
+          "left": {
+            "text": "46, wie in der Ausgangszelle.",
+            "sources": [
+              "Z1",
+              "Z2"
+            ]
+          },
+          "right": {
+            "text": "23, also ein einfacher Satz.",
+            "sources": [
+              "Z2"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "timelines": [
+    {
+      "id": "stadtstaat-kaiserreich",
+      "title": "Vom Stadtstaat zum Kaiserreich",
+      "question": "Wie aus geteilter Macht die Herrschaft eines Einzelnen wurde",
+      "events": [
+        {
+          "date": {
+            "year": -287
+          },
+          "title": "Volksbeschlüsse werden Gesetz",
+          "text": "Beschlüsse der plebejischen Versammlung gelten nun für alle. Die Ständekämpfe enden.",
+          "sources": [
+            "R6"
+          ],
+          "articleId": "roemischer-senat"
+        },
+        {
+          "date": {
+            "year": -82
+          },
+          "title": "Sulla siegt im Bürgerkrieg",
+          "text": "Er wird Diktator ohne zeitliche Grenze und verdoppelt später die Zahl der Senatoren.",
+          "sources": [
+            "R7"
+          ],
+          "articleId": "roemischer-senat"
+        },
+        {
+          "date": {
+            "year": -60
+          },
+          "title": "Bündnis der drei Mächtigen",
+          "text": "Caesar, Pompeius und Crassus machen Politik am Senat vorbei.",
+          "sources": [
+            "R7"
+          ],
+          "articleId": "caesar"
+        },
+        {
+          "date": {
+            "year": -48
+          },
+          "title": "Schlacht von Pharsalos",
+          "text": "Caesar besiegt Pompeius in Griechenland.",
+          "sources": [
+            "R3"
+          ],
+          "articleId": "caesar"
+        },
+        {
+          "date": {
+            "year": -44,
+            "month": 3
+          },
+          "title": "Attentat auf Caesar",
+          "text": "Senatoren töten ihn an den Iden des März. Der Bürgerkrieg beginnt von Neuem.",
+          "sources": [
+            "R3",
+            "R5"
+          ],
+          "articleId": "caesar"
+        },
+        {
+          "date": {
+            "year": -43,
+            "month": 11
+          },
+          "title": "Zweites Triumvirat",
+          "text": "Octavian, Antonius und Lepidus teilen die Macht, diesmal per Gesetz.",
+          "sources": [
+            "R3"
+          ],
+          "articleId": "augustus"
+        },
+        {
+          "date": {
+            "year": -31
+          },
+          "title": "Schlacht bei Actium",
+          "text": "Octavian besiegt Antonius und Kleopatra. Der Bürgerkrieg ist entschieden.",
+          "sources": [
+            "R3",
+            "R11"
+          ],
+          "articleId": "augustus"
+        },
+        {
+          "date": {
+            "year": -27,
+            "month": 1,
+            "day": 16
+          },
+          "title": "Aus Octavian wird Augustus",
+          "text": "Drei Tage nach der feierlichen Rückgabe seiner Vollmachten erhält er den neuen Namen.",
+          "sources": [
+            "R4"
+          ],
+          "articleId": "augustus"
+        },
+        {
+          "date": {
+            "year": -23
+          },
+          "title": "Neue Vollmachten",
+          "text": "Augustus gibt das Konsulat ab und erhält die Amtsgewalt eines Volkstribuns auf Lebenszeit.",
+          "sources": [
+            "R4"
+          ],
+          "articleId": "prinzipat"
+        }
+      ]
+    }
+  ]
+}

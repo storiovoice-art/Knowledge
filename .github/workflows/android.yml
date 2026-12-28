@@ -1,0 +1,90 @@
+name: Android APK
+
+on:
+  push:
+    branches: [main, "claude/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  apk:
+    name: Prüfen und APK bauen
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      LC_ALL: C.UTF-8
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Gradle Wrapper prüfen
+        uses: gradle/actions/wrapper-validation@e8fca55a592a1b6a1217db26eec54c8faaf5aceb # v6.5.0
+
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        with:
+          distribution: temurin
+          java-version: "21"
+          cache: gradle
+
+      # Gleicher Testschlüssel über mehrere Läufe, damit sich eine neue Test-APK über die alte installieren lässt.
+      # Verfällt der Zwischenspeicher, erzeugt der Build einen neuen Schlüssel.
+      - name: Testschlüssel wiederverwenden
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ~/.android/debug.keystore
+          key: debug-keystore-v1
+
+      - name: Wrapper ist ausführbar
+        run: test -x ./gradlew
+
+      - name: Inhalte und Fachkern prüfen
+        run: ./gradlew --no-daemon :tools:validateContent :core:test
+
+      - name: Testen, Lint, APK bauen
+        run: ./gradlew --no-daemon :app:testDebugUnitTest :app:lintDebug :app:assembleDebug
+
+      - name: APK benennen
+        run: |
+          mkdir -p ausgabe
+          cp app/build/outputs/apk/debug/app-debug.apk ausgabe/Wissensatlas-debug.apk
+          ls -l ausgabe
+
+      - name: APK bereitstellen
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: Wissensatlas-APK
+          path: ausgabe/Wissensatlas-debug.apk
+          if-no-files-found: error
+          retention-days: 7
+
+      - name: Inhaltspakete zusammenstellen
+        run: |
+          mkdir -p inhalte
+          cp content/pakete/*.json content/updates/*.json docs/LIESMICH-Inhalte.txt inhalte/
+          ls -l inhalte
+
+      - name: Inhaltspakete bereitstellen
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: Wissensatlas-Inhalte
+          path: inhalte/
+          if-no-files-found: error
+          retention-days: 7
+
+      - name: Berichte bei Fehlern
+        if: failure()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: Fehlerberichte
+          path: |
+            **/build/reports/tests/**
+            app/build/reports/lint-results-debug.html
+          if-no-files-found: ignore
+          retention-days: 7

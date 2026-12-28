@@ -1,0 +1,236 @@
+{
+  "schemaVersion": 1,
+  "packageId": "kaputt",
+  "contentVersion": 1,
+  "title": "Beispiel-Update: Inflation vertieft",
+  "description": "Zeigt, wie ein Paket einen vorhandenen Artikel ergänzt. Die Ergänzung ist eine nachrechenbare Illustration ohne neue Tatsachenbehauptung.",
+  "language": "de",
+  "articles": [
+    {
+      "id": "inflation",
+      "revision": 2,
+      "title": "Inflation",
+      "question": "Warum bleibt der Einkauf teuer, obwohl die Inflation sinkt?",
+      "type": "begriff",
+      "subject": "wirtschaft",
+      "subtopics": [
+        "geld-preise"
+      ],
+      "summary": [
+        {
+          "text": "Die Inflationsrate gibt an, wie stark sich das allgemeine Preisniveau gegenüber einem Vergleichszeitraum verändert hat. Solange die Rate positiv ist, steigt das Preisniveau weiter. Einzelne Produkte können gleichzeitig günstiger werden.",
+          "sources": [
+            "GIBTSNICHT"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "id": "warenkorb",
+          "heading": "Was macht eine sinkende Rate mit den Preisen?",
+          "depth": "zusammenhang",
+          "paragraphs": [
+            {
+              "text": "<script>alert(1)</script>",
+              "sources": [
+                "W1",
+                "W2"
+              ],
+              "lead": "Rechenbeispiel mit fiktiven Preisen.",
+              "kind": "beispiel"
+            },
+            {
+              "text": "Im deutschen Verbraucherpreisindex fließen die Güter nach ihrem Anteil an den Konsumausgaben gewichtet ein.",
+              "sources": [
+                "W1",
+                "W2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "raten-verketten",
+          "heading": "Warum ergeben zehn und zwei Prozent mehr als zwölf?",
+          "depth": "vertiefung",
+          "paragraphs": [
+            {
+              "lead": "Dasselbe Rechenbeispiel, zu Ende gerechnet.",
+              "text": "Von 100 auf 112,20 Euro sind es 12,2 Prozent, nicht 12. Die zwei Prozent des zweiten Jahres werden auf 110 Euro berechnet, also auch auf die Teuerung des ersten Jahres. Wer mehrere Jahre vergleicht, multipliziert deshalb die Faktoren: 1,10 × 1,02 = 1,122. Umgekehrt müsste der Preis von 110 Euro um gut neun Prozent fallen, damit der Warenkorb wieder 100 Euro kostet.",
+              "sources": [],
+              "kind": "beispiel"
+            }
+          ]
+        }
+      ],
+      "aliases": [
+        "Teuerung",
+        "Inflationsrate",
+        "Preissteigerung"
+      ],
+      "tags": [
+        "Verbraucherpreisindex",
+        "Warenkorb",
+        "Kaufkraft"
+      ],
+      "facets": {
+        "land": [
+          "Deutschland"
+        ],
+        "kennzahl": [
+          "Verbraucherpreise"
+        ]
+      },
+      "periods": [
+        {
+          "start": {
+            "year": 0
+          },
+          "end": {
+            "year": 5
+          }
+        }
+      ],
+      "related": [
+        {
+          "articleId": "kein-artikel",
+          "reason": "Noch ein Fall, in dem Einzelnes und Durchschnitt auseinanderfallen"
+        },
+        {
+          "articleId": "politics-und-policy",
+          "reason": "Vokabular für englische Wirtschaftsnachrichten"
+        }
+      ],
+      "origin": "Startbestand",
+      "contentAsOf": "2026-12-28",
+      "dataSeries": [
+        {
+          "provider": "worldbank",
+          "indicator": "FP.CPI.TOTL.ZG",
+          "country": "DEU",
+          "countryLabel": "Deutschland",
+          "label": "Inflation, Verbraucherpreise (jährlich)",
+          "unit": "%",
+          "sourceNote": "Weltbank als Plattform, Internationaler Währungsfonds (IWF) als Quelle der Reihe",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.de",
+          "pageUrl": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=DE",
+          "caveat": "Jahreswert. Er ist nicht mit der monatlichen Vorjahresrate des Statistischen Bundesamts zu verwechseln."
+        }
+      ],
+      "changeNote": "Ergänzt um die Frage, warum sich zwei Teuerungsraten nicht einfach addieren lassen."
+    },
+    {
+      "id": "inflation",
+      "revision": 2,
+      "title": "Inflation",
+      "question": "Warum bleibt der Einkauf teuer, obwohl die Inflation sinkt?",
+      "type": "begriff",
+      "subject": "wirtschaft",
+      "subtopics": [
+        "geld-preise"
+      ],
+      "summary": [
+        {
+          "text": "Die Inflationsrate gibt an, wie stark sich das allgemeine Preisniveau gegenüber einem Vergleichszeitraum verändert hat. Solange die Rate positiv ist, steigt das Preisniveau weiter. Einzelne Produkte können gleichzeitig günstiger werden.",
+          "sources": [
+            "GIBTSNICHT"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "id": "warenkorb",
+          "heading": "Was macht eine sinkende Rate mit den Preisen?",
+          "depth": "zusammenhang",
+          "paragraphs": [
+            {
+              "text": "<script>alert(1)</script>",
+              "sources": [
+                "W1",
+                "W2"
+              ],
+              "lead": "Rechenbeispiel mit fiktiven Preisen.",
+              "kind": "beispiel"
+            },
+            {
+              "text": "Im deutschen Verbraucherpreisindex fließen die Güter nach ihrem Anteil an den Konsumausgaben gewichtet ein.",
+              "sources": [
+                "W1",
+                "W2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "raten-verketten",
+          "heading": "Warum ergeben zehn und zwei Prozent mehr als zwölf?",
+          "depth": "vertiefung",
+          "paragraphs": [
+            {
+              "lead": "Dasselbe Rechenbeispiel, zu Ende gerechnet.",
+              "text": "Von 100 auf 112,20 Euro sind es 12,2 Prozent, nicht 12. Die zwei Prozent des zweiten Jahres werden auf 110 Euro berechnet, also auch auf die Teuerung des ersten Jahres. Wer mehrere Jahre vergleicht, multipliziert deshalb die Faktoren: 1,10 × 1,02 = 1,122. Umgekehrt müsste der Preis von 110 Euro um gut neun Prozent fallen, damit der Warenkorb wieder 100 Euro kostet.",
+              "sources": [],
+              "kind": "beispiel"
+            }
+          ]
+        }
+      ],
+      "aliases": [
+        "Teuerung",
+        "Inflationsrate",
+        "Preissteigerung"
+      ],
+      "tags": [
+        "Verbraucherpreisindex",
+        "Warenkorb",
+        "Kaufkraft"
+      ],
+      "facets": {
+        "land": [
+          "Deutschland"
+        ],
+        "kennzahl": [
+          "Verbraucherpreise"
+        ]
+      },
+      "periods": [
+        {
+          "start": {
+            "year": 0
+          },
+          "end": {
+            "year": 5
+          }
+        }
+      ],
+      "related": [
+        {
+          "articleId": "kein-artikel",
+          "reason": "Noch ein Fall, in dem Einzelnes und Durchschnitt auseinanderfallen"
+        },
+        {
+          "articleId": "politics-und-policy",
+          "reason": "Vokabular für englische Wirtschaftsnachrichten"
+        }
+      ],
+      "origin": "Startbestand",
+      "contentAsOf": "2026-12-28",
+      "dataSeries": [
+        {
+          "provider": "worldbank",
+          "indicator": "FP.CPI.TOTL.ZG",
+          "country": "DEU",
+          "countryLabel": "Deutschland",
+          "label": "Inflation, Verbraucherpreise (jährlich)",
+          "unit": "%",
+          "sourceNote": "Weltbank als Plattform, Internationaler Währungsfonds (IWF) als Quelle der Reihe",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.de",
+          "pageUrl": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=DE",
+          "caveat": "Jahreswert. Er ist nicht mit der monatlichen Vorjahresrate des Statistischen Bundesamts zu verwechseln."
+        }
+      ],
+      "changeNote": "Ergänzt um die Frage, warum sich zwei Teuerungsraten nicht einfach addieren lassen."
+    }
+  ]
+}

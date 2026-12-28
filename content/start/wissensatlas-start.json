@@ -1,0 +1,2489 @@
+{
+  "schemaVersion": 1,
+  "packageId": "wissensatlas-start",
+  "contentVersion": 1,
+  "title": "Startbestand",
+  "description": "18 Starttexte mit ihren Belegen.",
+  "language": "de",
+  "facets": [
+    {
+      "id": "land",
+      "label": "Land",
+      "order": 10,
+      "hint": "Heutige Staaten, auf deren Politik, Recht oder Kultur sich der Beitrag bezieht."
+    },
+    {
+      "id": "historischer-staat",
+      "label": "Historischer Staat",
+      "order": 20,
+      "hint": "Zugehörigkeit nach damaligen Verhältnissen."
+    },
+    {
+      "id": "heutige-region",
+      "label": "Schauplatz heute",
+      "order": 30,
+      "hint": "Heutige Lage der Schauplätze. Das ist keine Aussage über die Nationalität historischer Personen."
+    },
+    {
+      "id": "kulturraum",
+      "label": "Kulturraum",
+      "order": 40
+    },
+    {
+      "id": "herrschaftsform",
+      "label": "Herrschaftsform",
+      "order": 50
+    },
+    {
+      "id": "ebene",
+      "label": "Ebene",
+      "order": 60
+    },
+    {
+      "id": "institution",
+      "label": "Institution",
+      "order": 70
+    },
+    {
+      "id": "wortart",
+      "label": "Wortart",
+      "order": 80
+    },
+    {
+      "id": "fachgebiet",
+      "label": "Fachgebiet",
+      "order": 90
+    },
+    {
+      "id": "technik",
+      "label": "Technik",
+      "order": 100
+    },
+    {
+      "id": "werktyp",
+      "label": "Werktyp",
+      "order": 110
+    },
+    {
+      "id": "organismus",
+      "label": "Organismus",
+      "order": 120
+    },
+    {
+      "id": "organisationsebene",
+      "label": "Organisationsebene",
+      "order": 130
+    },
+    {
+      "id": "kennzahl",
+      "label": "Kennzahl",
+      "order": 140
+    },
+    {
+      "id": "himmelskoerper",
+      "label": "Himmelskörper",
+      "order": 150
+    }
+  ],
+  "subjects": [
+    {
+      "id": "geschichte",
+      "title": "Geschichte",
+      "description": "Epochen, Mächte und Menschen",
+      "order": 10,
+      "subtopics": [
+        {
+          "id": "fruehgeschichte",
+          "title": "Frühgeschichte",
+          "order": 10
+        },
+        {
+          "id": "antike",
+          "title": "Antike",
+          "order": 20
+        },
+        {
+          "id": "mittelalter",
+          "title": "Mittelalter",
+          "order": 30
+        },
+        {
+          "id": "fruehe-neuzeit",
+          "title": "Frühe Neuzeit",
+          "order": 40
+        },
+        {
+          "id": "langes-19-jahrhundert",
+          "title": "Langes 19. Jahrhundert",
+          "order": 50
+        },
+        {
+          "id": "weltkriege",
+          "title": "Weltkriege",
+          "order": 60
+        },
+        {
+          "id": "kalter-krieg",
+          "title": "Kalter Krieg",
+          "order": 70
+        },
+        {
+          "id": "zeitgeschichte",
+          "title": "Zeitgeschichte",
+          "order": 80
+        }
+      ]
+    },
+    {
+      "id": "politik-recht",
+      "title": "Politik und Recht",
+      "description": "Institutionen, Verfahren und Ideen",
+      "order": 20,
+      "subtopics": [
+        {
+          "id": "institutionen",
+          "title": "Institutionen",
+          "order": 10
+        },
+        {
+          "id": "verfassungen",
+          "title": "Verfassungen",
+          "order": 20
+        },
+        {
+          "id": "wahlen",
+          "title": "Wahlen",
+          "order": 30
+        },
+        {
+          "id": "parteien",
+          "title": "Parteien",
+          "order": 40
+        },
+        {
+          "id": "ideengeschichte",
+          "title": "Ideengeschichte",
+          "order": 50
+        },
+        {
+          "id": "internationale-beziehungen",
+          "title": "Internationale Beziehungen",
+          "order": 60
+        },
+        {
+          "id": "europaeische-union",
+          "title": "Europäische Union",
+          "order": 70
+        },
+        {
+          "id": "politische-systeme",
+          "title": "Politische Systeme",
+          "order": 80
+        }
+      ]
+    },
+    {
+      "id": "deutsch",
+      "title": "Deutsch und Fremdwörter",
+      "description": "Bedeutung, Herkunft und Gebrauch",
+      "order": 30,
+      "subtopics": [
+        {
+          "id": "bedeutung-herkunft",
+          "title": "Bedeutung und Herkunft",
+          "order": 10
+        },
+        {
+          "id": "stil",
+          "title": "Stil",
+          "order": 20
+        },
+        {
+          "id": "rhetorische-mittel",
+          "title": "Rhetorische Mittel",
+          "order": 30
+        },
+        {
+          "id": "verwechselbare-begriffe",
+          "title": "Verwechselbare Begriffe",
+          "order": 40
+        }
+      ]
+    },
+    {
+      "id": "englisch",
+      "title": "Englisch",
+      "description": "Nuancen, falsche Freunde und Mediensprache",
+      "order": 40,
+      "subtopics": [
+        {
+          "id": "politik-medien",
+          "title": "Politik und Medien",
+          "order": 10
+        },
+        {
+          "id": "falsche-freunde",
+          "title": "Falsche Freunde",
+          "order": 20
+        },
+        {
+          "id": "bedeutungsnuancen",
+          "title": "Bedeutungsnuancen",
+          "order": 30
+        },
+        {
+          "id": "redewendungen",
+          "title": "Redewendungen",
+          "order": 40
+        },
+        {
+          "id": "kollokationen",
+          "title": "Kollokationen",
+          "order": 50
+        },
+        {
+          "id": "grammatik-en",
+          "title": "Grammatik",
+          "order": 60
+        }
+      ]
+    },
+    {
+      "id": "kunst-kultur",
+      "title": "Kunst und Kultur",
+      "description": "Stile, Künstler und Werke",
+      "order": 50,
+      "subtopics": [
+        {
+          "id": "epochen-stile",
+          "title": "Epochen und Stile",
+          "order": 10
+        },
+        {
+          "id": "kuenstler",
+          "title": "Künstlerinnen und Künstler",
+          "order": 20
+        },
+        {
+          "id": "werke",
+          "title": "Werke",
+          "order": 30
+        },
+        {
+          "id": "architektur",
+          "title": "Architektur",
+          "order": 40
+        },
+        {
+          "id": "literatur",
+          "title": "Literatur",
+          "order": 50
+        },
+        {
+          "id": "musikgeschichte",
+          "title": "Musikgeschichte",
+          "order": 60
+        }
+      ]
+    },
+    {
+      "id": "biologie",
+      "title": "Biologie",
+      "description": "Evolution, Zelle und Lebensräume",
+      "order": 60,
+      "subtopics": [
+        {
+          "id": "evolution",
+          "title": "Evolution",
+          "order": 10
+        },
+        {
+          "id": "oekologie",
+          "title": "Ökologie",
+          "order": 20
+        },
+        {
+          "id": "genetik",
+          "title": "Genetik",
+          "order": 30
+        },
+        {
+          "id": "zelle",
+          "title": "Zelle",
+          "order": 40
+        },
+        {
+          "id": "anatomie",
+          "title": "Anatomie",
+          "order": 50
+        },
+        {
+          "id": "pflanzen-tiere",
+          "title": "Pflanzen und Tiere",
+          "order": 60
+        }
+      ]
+    },
+    {
+      "id": "wirtschaft",
+      "title": "Wirtschaft",
+      "description": "Geld, Preise und Arbeit",
+      "order": 70,
+      "subtopics": [
+        {
+          "id": "geld-preise",
+          "title": "Geld und Preise",
+          "order": 10
+        },
+        {
+          "id": "konjunktur",
+          "title": "Konjunktur",
+          "order": 20
+        },
+        {
+          "id": "arbeit",
+          "title": "Arbeit",
+          "order": 30
+        },
+        {
+          "id": "maerkte-handel",
+          "title": "Märkte und Handel",
+          "order": 40
+        }
+      ]
+    },
+    {
+      "id": "geografie-astronomie",
+      "title": "Geografie und Astronomie",
+      "description": "Erde, Klima und Kosmos",
+      "order": 80,
+      "subtopics": [
+        {
+          "id": "laender-karten",
+          "title": "Länder und Karten",
+          "order": 10
+        },
+        {
+          "id": "klima",
+          "title": "Klima",
+          "order": 20
+        },
+        {
+          "id": "landschaften",
+          "title": "Landschaften",
+          "order": 30
+        },
+        {
+          "id": "erde",
+          "title": "Erde",
+          "order": 40
+        },
+        {
+          "id": "sonnensystem",
+          "title": "Sonnensystem",
+          "order": 50
+        },
+        {
+          "id": "kosmos",
+          "title": "Kosmos",
+          "order": 60
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "organization": "World History Encyclopedia",
+      "title": "Roman Republic",
+      "url": "https://www.worldhistory.org/Roman_Republic/",
+      "language": "en",
+      "shortLabel": "World History Enc."
+    },
+    {
+      "id": "R2",
+      "organization": "National Geographic Education",
+      "title": "Roman Republic",
+      "url": "https://education.nationalgeographic.org/resource/roman-republic/",
+      "language": "en",
+      "shortLabel": "National Geographic",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "id": "K1",
+      "organization": "World History Encyclopedia",
+      "title": "Carthage",
+      "url": "https://www.worldhistory.org/carthage/",
+      "language": "en",
+      "shortLabel": "World History Enc."
+    },
+    {
+      "id": "K2",
+      "organization": "World History Encyclopedia",
+      "title": "Zweiter Punischer Krieg",
+      "url": "https://www.worldhistory.org/trans/de/1-654/zweiter-punischer-krieg/",
+      "language": "de",
+      "shortLabel": "World History Enc."
+    },
+    {
+      "id": "K3",
+      "organization": "Universität Hamburg, eManual Alte Geschichte",
+      "title": "Die Folgen der Schlacht von Cannae",
+      "url": "https://emanualaltegeschichte.blogs.uni-hamburg.de/die-folgen-der-schlacht-von-cannae/",
+      "language": "de",
+      "shortLabel": "Uni Hamburg",
+      "locator": "besonders der Kommentar zu Leitfrage 3",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "id": "A1",
+      "organization": "World History Encyclopedia",
+      "title": "Alexander the Great",
+      "url": "https://www.worldhistory.org/Alexander_the_Great/",
+      "language": "en",
+      "shortLabel": "World History Enc."
+    },
+    {
+      "id": "A2",
+      "organization": "Metropolitan Museum of Art",
+      "title": "Pergamon and the Hellenistic Kingdoms, Exhibition Galleries",
+      "url": "https://www.metmuseum.org/exhibitions/listings/2016/pergamon/exhibition-galleries",
+      "language": "en",
+      "shortLabel": "Met Museum",
+      "locator": "besonders „Alexander the Great and His World“"
+    },
+    {
+      "id": "N1",
+      "organization": "Fondation Napoléon",
+      "title": "La proclamation de l’Empire, 18 mai 1804",
+      "url": "https://www.napoleon.org/histoire-des-2-empires/dossiers-thematiques/la-proclamation-de-lempire-18-mai-1804/",
+      "language": "fr",
+      "shortLabel": "Fondation Napoléon",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "id": "N2",
+      "organization": "Deutsches Historisches Museum",
+      "title": "Befreiungskriege gegen Napoleon",
+      "url": "https://www.dhm.de/bildung/ida/krieg-frieden/nation/",
+      "language": "de",
+      "shortLabel": "DHM",
+      "locator": "Kaiserkrönung und Waterloo",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "id": "N3",
+      "organization": "Fondation Napoléon",
+      "title": "Napoléon Bonaparte, du général à l’Empereur des Français",
+      "url": "https://www.napoleon.org/jeunes-historiens/napodoc/la-bio-a-retenir-napoleon-bonaparte-du-general-a-lempereur-des-francais-1769-1821/",
+      "language": "fr",
+      "shortLabel": "Fondation Napoléon",
+      "locator": "Staatsstreich 1799 und Abdankungen",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "id": "P1",
+      "organization": "Gesetze im Internet",
+      "title": "Grundgesetz, Artikel 67",
+      "url": "https://www.gesetze-im-internet.de/gg/art_67.html",
+      "language": "de",
+      "shortLabel": "Art. 67 GG"
+    },
+    {
+      "id": "P2",
+      "organization": "Deutscher Bundestag",
+      "title": "Konstruktives Misstrauensvotum",
+      "url": "https://www.bundestag.de/services/glossar/konst_misstrau-245482",
+      "language": "de",
+      "shortLabel": "Bundestag",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "id": "P3",
+      "organization": "Gesetze im Internet",
+      "title": "Grundgesetz, Artikel 68",
+      "url": "https://www.gesetze-im-internet.de/gg/art_68.html",
+      "language": "de",
+      "shortLabel": "Art. 68 GG"
+    },
+    {
+      "id": "P4",
+      "organization": "Deutscher Bundestag",
+      "title": "Vertrauensfrage",
+      "url": "https://www.bundestag.de/services/glossar/vertrauensfrage-245558",
+      "language": "de",
+      "shortLabel": "Bundestag",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "id": "D1",
+      "organization": "Duden",
+      "title": "ambivalent",
+      "url": "https://www.duden.de/rechtschreibung/ambivalent",
+      "language": "de",
+      "shortLabel": "Duden",
+      "locator": "Bedeutung und Herkunft",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "id": "D2",
+      "organization": "Duden",
+      "title": "ambigue",
+      "url": "https://www.duden.de/rechtschreibung/ambigue",
+      "language": "de",
+      "shortLabel": "Duden",
+      "locator": "Bedeutung",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "id": "E1",
+      "organization": "Merriam-Webster",
+      "title": "eventually",
+      "url": "https://www.merriam-webster.com/dictionary/eventually",
+      "language": "en",
+      "shortLabel": "Merriam-Webster",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "id": "E2",
+      "organization": "Merriam-Webster",
+      "title": "possibly",
+      "url": "https://www.merriam-webster.com/dictionary/possibly",
+      "language": "en",
+      "shortLabel": "Merriam-Webster",
+      "locator": "Bedeutung „perhaps“",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "id": "E3",
+      "organization": "Merriam-Webster",
+      "title": "politics",
+      "url": "https://www.merriam-webster.com/dictionary/politics",
+      "language": "en",
+      "shortLabel": "Merriam-Webster",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "id": "E4",
+      "organization": "Merriam-Webster",
+      "title": "policy",
+      "url": "https://www.merriam-webster.com/dictionary/policy",
+      "language": "en",
+      "shortLabel": "Merriam-Webster",
+      "locator": "Bedeutung „course of action“",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "id": "U1",
+      "organization": "Metropolitan Museum of Art",
+      "title": "Impressionism, Art and Modernity",
+      "url": "https://www.metmuseum.org/essays/impressionism-art-and-modernity",
+      "language": "en",
+      "shortLabel": "Met Museum"
+    },
+    {
+      "id": "U2",
+      "organization": "Metropolitan Museum of Art",
+      "title": "Claude Monet, 1840–1926",
+      "url": "https://www.metmuseum.org/essays/claude-monet-1840-1926",
+      "language": "en",
+      "shortLabel": "Met Museum",
+      "locator": "besonders die Gemäldeserien der 1890er-Jahre"
+    },
+    {
+      "id": "B1",
+      "organization": "Natural History Museum, London",
+      "title": "What is natural selection?",
+      "url": "https://www.nhm.ac.uk/discover/what-is-natural-selection.html",
+      "language": "en",
+      "shortLabel": "NHM London",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "id": "B2",
+      "organization": "Natural History Museum, London",
+      "title": "Peppered moth lucky landing",
+      "url": "https://www.nhm.ac.uk/schools/teaching-resources/key-stage-2/evolution-and-inheritance/species-variation-game-peppered-moth-lucky-landing.html",
+      "language": "en",
+      "shortLabel": "NHM London",
+      "locator": "Modell der Tarnung",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "id": "W1",
+      "organization": "Europäische Zentralbank",
+      "title": "Was ist Inflation?",
+      "url": "https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me-more/html/what_is_inflation.de.html",
+      "language": "de",
+      "shortLabel": "EZB",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "id": "W2",
+      "organization": "Statistisches Bundesamt",
+      "title": "Verbraucherpreisindex und Inflationsrate",
+      "url": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
+      "language": "de",
+      "shortLabel": "Destatis",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "id": "G1",
+      "organization": "NASA Space Place",
+      "title": "What Causes the Seasons?",
+      "url": "https://spaceplace.nasa.gov/seasons/en/",
+      "language": "en",
+      "shortLabel": "NASA",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "id": "G2",
+      "organization": "Europäische Weltraumorganisation",
+      "title": "Seasons on other planets",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/seasons-on-other-planets",
+      "language": "en",
+      "shortLabel": "ESA",
+      "locator": "Abschnitt zur Erde",
+      "retrieved": "2026-12-28"
+    }
+  ],
+  "articles": [
+    {
+      "id": "roemische-republik",
+      "revision": 1,
+      "title": "Römische Republik",
+      "question": "Wer entschied in Rom zur Zeit Hannibals?",
+      "type": "staat",
+      "subject": "geschichte",
+      "subtopics": [
+        "antike"
+      ],
+      "summary": [
+        {
+          "text": "Zwei gewählte Konsuln teilten sich die politische und militärische Führung. Ihre Amtszeit betrug in der Regel ein Jahr. Jeder konnte Entscheidungen des anderen blockieren.",
+          "sources": [
+            "R1"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "id": "macht-verteilung",
+          "heading": "Wie verteilte sich die Macht jenseits der Konsuln?",
+          "depth": "zusammenhang",
+          "paragraphs": [
+            {
+              "text": "Auch der Senat hatte erheblichen Einfluss, etwa auf die Außenpolitik und die Finanzen. Über Gesetze stimmten Volksversammlungen ab. Wer von „der Entscheidung Roms“ liest, kann deshalb genauer fragen, wer einen Vorschlag machte, wer darüber abstimmte und wer ihn ausführte. Der politische Einfluss war ungleich verteilt. Die Plebejer mussten sich wichtige Mitspracherechte erst erkämpfen.",
+              "sources": [
+                "R1",
+                "R2"
+              ]
+            }
+          ]
+        }
+      ],
+      "aliases": [
+        "Rom",
+        "Res publica",
+        "Roman Republic",
+        "Republikanisches Rom"
+      ],
+      "tags": [
+        "Konsul",
+        "Senat",
+        "Volksversammlung",
+        "Plebejer"
+      ],
+      "facets": {
+        "historischer-staat": [
+          "Römische Republik"
+        ],
+        "heutige-region": [
+          "Italien"
+        ],
+        "kulturraum": [
+          "Mittelmeerraum"
+        ],
+        "herrschaftsform": [
+          "Republik"
+        ]
+      },
+      "periods": [
+        {
+          "start": {
+            "year": -218
+          },
+          "end": {
+            "year": -201
+          },
+          "label": "Im Text behandelte Zeit Hannibals"
+        }
+      ],
+      "related": [
+        {
+          "articleId": "schlacht-von-cannae",
+          "reason": "Zeigt, was Roms Bündnissystem in der Krise wert war"
+        },
+        {
+          "articleId": "karthago",
+          "reason": "Der Gegner mit einer eigenen Stadtverfassung und Seemacht im Westen"
+        },
+        {
+          "articleId": "konstruktives-misstrauensvotum",
+          "reason": "Zum Vergleich: wie eine heutige Verfassung Machtwechsel ordnet"
+        }
+      ],
+      "origin": "Startbestand",
+      "contentAsOf": "2026-12-28"
+    },
+    {
+      "id": "karthago",
+      "revision": 1,
+      "title": "Karthago",
+      "question": "Wo lag Hannibals Heimat?",
+      "type": "staat",
+      "subject": "geschichte",
+      "subtopics": [
+        "antike"
+      ],
+      "summary": [
+        {
+          "text": "Karthago war ein phönizisch geprägter Stadtstaat an der nordafrikanischen Küste, nahe dem heutigen Tunis. Von dort aus erstreckte sich sein Einfluss über Teile des westlichen Mittelmeers.",
+          "sources": [
+            "K1"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "id": "iberische-halbinsel",
+          "heading": "Warum begann der Zug nach Italien auf der Iberischen Halbinsel?",
+          "depth": "zusammenhang",
+          "paragraphs": [
+            {
+              "text": "Karthago hatte unter anderem Besitzungen auf Sizilien und auf der Iberischen Halbinsel. Das erklärt den scheinbaren Umweg auf einer Karte des [[zweiter-punischer-krieg|Zweiten Punischen Krieges]]. [[hannibal|Hannibals]] Feldzug nach Italien begann auf der Iberischen Halbinsel. Dort lag ein Machtzentrum Karthagos, von dem aus er sein Heer über die Alpen führte.",
+              "sources": [
+                "K1",
+                "K2"
+              ]
+            }
+          ]
+        }
+      ],
+      "aliases": [
+        "Carthage",
+        "Carthago",
+        "Punier"
+      ],
+      "tags": [
+        "Phönizier",
+        "Mittelmeer",
+        "Stadtstaat"
+      ],
+      "facets": {
+        "historischer-staat": [
+          "Karthago"
+        ],
+        "heutige-region": [
+          "Nordafrika",
+          "Tunesien",
+          "Iberische Halbinsel",
+          "Sizilien"
+        ],
+        "kulturraum": [
+          "Mittelmeerraum"
+        ],
+        "herrschaftsform": [
+          "Stadtstaat"
+        ]
+      },
+      "periods": [
+        {
+          "start": {
+            "year": -218
+          },
+          "end": {
+            "year": -201
+          },
+          "label": "Im Text behandelter Krieg gegen Rom"
+        }
+      ],
+      "related": [
+        {
+          "articleId": "hannibal",
+          "reason": "Der Feldherr, der von hier aus Rom in Bedrängnis brachte"
+        },
+        {
+          "articleId": "roemische-republik",
+          "reason": "Wie auf der Gegenseite entschieden wurde"
+        }
+      ],
+      "origin": "Startbestand",
+      "contentAsOf": "2026-12-28"
+    },
+    {
+      "id": "hannibal",
+      "revision": 1,
+      "title": "Hannibal",
+      "question": "Was machte Hannibal für Rom so gefährlich?",
+      "type": "person",
+      "subject": "geschichte",
+      "subtopics": [
+        "antike"
+      ],
+      "summary": [
+        {
+          "text": "Der karthagische Feldherr führte 218 v. Chr. ein Heer über die Alpen nach Italien. Seine Siege an der Trebia, am Trasimenischen See und bei [[schlacht-von-cannae|Cannae]] brachten Rom innerhalb weniger Jahre in Bedrängnis.",
+          "sources": [
+            "K2",
+            "K3"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "id": "verbuendete",
+          "heading": "Warum kam es auf Roms Verbündete an?",
+          "depth": "zusammenhang",
+          "paragraphs": [
+            {
+              "text": "Die entscheidende politische Frage war, wie viele Verbündete Rom nach diesen Niederlagen noch halten konnte. Einige wechselten die Seite, viele blieben. Als der römische Feldherr Scipio später in Nordafrika angriff, musste [[karthago|Karthago]] sich dort verteidigen. 202 v. Chr. unterlag Hannibal bei Zama.",
+              "sources": [
+                "K2",
+                "K3"
+              ]
+            }
+          ]
+        }
+      ],
+      "aliases": [
+        "Hannibal Barkas",
+        "Hannibal Barca"
+      ],
+      "tags": [
+        "Feldherr",
+        "Alpenüberquerung",
+        "Zama",
+        "Scipio",
+        "Trebia",
+        "Trasimenischer See"
+      ],
+      "facets": {
+        "historischer-staat": [
+          "Karthago"
+        ],
+        "heutige-region": [
+          "Italien",
+          "Nordafrika",
+          "Iberische Halbinsel"
+        ],
+        "kulturraum": [
+          "Mittelmeerraum"
+        ]
+      },
+      "periods": [
+        {
+          "start": {
+            "year": -218
+          },
+          "end": {
+            "year": -202
+          },
+          "label": "Feldzüge gegen Rom"
+        }
+      ],
+      "related": [
+        {
+          "articleId": "schlacht-von-cannae",
+          "reason": "Warum gab Rom trotzdem nicht auf?"
+        },
+        {
+          "articleId": "zweiter-punischer-krieg",
+          "reason": "Der ganze Krieg mit seinen vier Schlüsseldaten"
+        },
+        {
+          "articleId": "alexander-der-grosse",
+          "reason": "Ein anderer Eroberer der Antike, dessen Reich ihn nicht überdauerte"
+        }
+      ],
+      "origin": "Startbestand",
+      "contentAsOf": "2026-12-28"
+    },
+    {
+      "id": "zweiter-punischer-krieg",
+      "revision": 1,
+      "title": "Zweiter Punischer Krieg",
+      "question": "Warum endete ein Krieg, den viele mit den Alpen verbinden, in Nordafrika?",
+      "type": "ereignis",
+      "subject": "geschichte",
+      "subtopics": [
+        "antike"
+      ],
+      "summary": [
+        {
+          "text": "Rom und Karthago kämpften von 218 bis 201 v. Chr. an mehreren Schauplätzen. Während [[hannibal|Hannibal]] in Italien stand, gewann Rom auf der Iberischen Halbinsel an Boden. Scipio griff schließlich [[karthago|Karthago]] in Nordafrika an.",
+          "sources": [
+            "K2"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "id": "vier-daten",
+          "heading": "Vier Daten zur Orientierung",
+          "depth": "zusammenhang",
+          "paragraphs": [
+            {
+              "text": "218 v. Chr. überquert Hannibal die Alpen. 216 v. Chr. siegt er bei [[schlacht-von-cannae|Cannae]]. 202 v. Chr. gewinnt Rom die Schlacht bei Zama. 201 v. Chr. endet der Krieg mit einem Friedensschluss, der Karthagos militärischen Handlungsspielraum stark einschränkt. Sieg und Friedensschluss liegen in verschiedenen Jahren.",
+              "sources": [
+                "K2",
+                "K3"
+              ]
+            }
+          ]
+        }
+      ],
+      "aliases": [
+        "2. Punischer Krieg",
+        "Zweiter Punischer",
+        "Hannibalischer Krieg",
+        "Second Punic War"
+      ],
+      "tags": [
+        "Scipio",
+        "Zama",
+        "Alpenüberquerung",
+        "Punische Kriege"
+      ],
+      "facets": {
+        "historischer-staat": [
+          "Römische Republik",
+          "Karthago"
+        ],
+        "heutige-region": [
+          "Italien",
+          "Nordafrika",
+          "Iberische Halbinsel"
+        ],
+        "kulturraum": [
+          "Mittelmeerraum"
+        ]
+      },
+      "periods": [
+        {
+          "start": {
+            "year": -218
+          },
+          "end": {
+            "year": -201
+          },
+          "label": "Kriegsdauer"
+        }
+      ],
+      "related": [
+        {
+          "articleId": "schlacht-von-cannae",
+          "reason": "Die größte Niederlage Roms und ihre Folgen"
+        },
+        {
+          "articleId": "roemische-republik",
+          "reason": "Wer in Rom über Krieg und Geld mitentschied"
+        }
+      ],
+      "origin": "Startbestand",
+      "contentAsOf": "2026-12-28"
+    },
+    {
+      "id": "schlacht-von-cannae",
+      "revision": 1,
+      "title": "Schlacht von Cannae",
+      "question": "Warum gab Rom nach Cannae nicht auf?",
+      "type": "ereignis",
+      "subject": "geschichte",
+      "subtopics": [
+        "antike"
+      ],
+      "summary": [
+        {
+          "text": "[[hannibal|Hannibal]] ließ 216 v. Chr. ein römisches Heer in Süditalien einkesseln. Die Niederlage kostete Rom viele Soldaten. Der Großteil seiner Verbündeten hielt aber zu Rom, darunter besonders die Latiner. Damit konnte Rom erneut Truppen aufstellen.",
+          "sources": [
+            "K2",
+            "K3"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "id": "marsch-auf-rom",
+          "heading": "Hätte Hannibal gleich nach Rom ziehen sollen?",
+          "depth": "vertiefung",
+          "paragraphs": [
+            {
+              "text": "Ein schneller Marsch hätte ihn vor eine befestigte Stadt geführt. Sein Heer war erschöpft und ihm fehlte geeignetes Belagerungsgerät.",
+              "sources": [
+                "K3"
+              ]
+            },
+            {
+              "text": "Ob er vor allem einen Verhandlungsfrieden erreichen wollte, ist eine historische Deutung. Wie ein sofortiger Angriff ausgegangen wäre, lässt sich aus den Quellen nicht sicher ableiten.",
+              "sources": [
+                "K3"
+              ],
+              "kind": "deutung"
+            }
+          ]
+        }
+      ],
+      "aliases": [
+        "Cannae",
+        "Kannä",
+        "Kannae",
+        "Battle of Cannae"
+      ],
+      "tags": [
+        "Einkesselung",
+        "Latiner",
+        "Bundesgenossen",
+        "Belagerung"
+      ],
+      "facets": {
+        "historischer-staat": [
+          "Römische Republik",
+          "Karthago"
+        ],
+        "heutige-region": [
+          "Italien"
+        ],
+        "kulturraum": [
+          "Mittelmeerraum"
+        ]
+      },
+      "periods": [
+        {
+          "start": {
+            "year": -216
+          },
+          "end": {
+            "year": -216
+          },
+          "label": "Schlacht"
+        }
+      ],
+      "related": [
+        {
+          "articleId": "hannibal",
+          "reason": "Der Sieger von Cannae und sein weiterer Weg"
+        },
+        {
+          "articleId": "zweiter-punischer-krieg",
+          "reason": "Wie der Krieg nach Cannae weiterging"
+        }
+      ],
+      "origin": "Startbestand",
+      "contentAsOf": "2026-12-28"
+    },
+    {
+      "id": "alexander-der-grosse",
+      "revision": 1,
+      "title": "Alexander der Große",
+      "question": "Wie weit reichte Alexanders Herrschaft?",
+      "type": "person",
+      "subject": "geschichte",
+      "subtopics": [
+        "antike"
+      ],
+      "summary": [
+        {
+          "text": "Alexander wurde 336 v. Chr. König von Makedonien. Er eroberte das Perserreich. Bei seinem Tod im Jahr 323 v. Chr. reichte seine Herrschaft von Griechenland über Ägypten und Vorderasien bis ins Indusgebiet.",
+          "sources": [
+            "A1",
+            "A2"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "id": "zusammenhalt",
+          "heading": "Was hielt das Reich zusammen?",
+          "depth": "zusammenhang",
+          "paragraphs": [
+            {
+              "text": "Nach seinem Tod zeigte sich, wie eng die politische Einheit mit seiner Person verbunden war. Mehrere seiner Feldherren kämpften um die Nachfolge. Aus ihren Machtgebieten entstanden eigene [[hellenismus|Königreiche]]. Noch lange orientierten sich Herrscher in ihrer bildlichen Darstellung an Alexander.",
+              "sources": [
+                "A1",
+                "A2"
+              ]
+            }
+          ]
+        }
+      ],
+      "aliases": [
+        "Alexander",
+        "Alexander III.",
+        "Alexander the Great"
+      ],
+      "tags": [
+        "Makedonien",
+        "Perserreich",
+        "Diadochen",
+        "Feldherr"
+      ],
+      "facets": {
+        "historischer-staat": [
+          "Makedonien",
+          "Perserreich"
+        ],
+        "heutige-region": [
+          "Griechenland",
+          "Ägypten",
+          "Vorderasien",
+          "Indusgebiet"
+        ],
+        "kulturraum": [
+          "Griechische Welt"
+        ],
+        "herrschaftsform": [
+          "Monarchie"
+        ]
+      },
+      "periods": [
+        {
+          "start": {
+            "year": -336
+          },
+          "end": {
+            "year": -323
+          },
+          "label": "Herrschaft"
+        }
+      ],
+      "related": [
+        {
+          "articleId": "hellenismus",
+          "reason": "Was aus seinem Herrschaftsgebiet wurde"
+        },
+        {
+          "articleId": "hannibal",
+          "reason": "Ein Feldherr, dessen Erfolg an Bündnissen hing"
+        },
+        {
+          "articleId": "napoleon-bonaparte",
+          "reason": "Auch hier war Herrschaft eng an eine Person gebunden"
+        }
+      ],
+      "origin": "Startbestand",
+      "contentAsOf": "2026-12-28"
+    },
+    {
+      "id": "hellenismus",
+      "revision": 1,
+      "title": "Hellenismus",
+      "question": "Was verbindet Ägypten, Makedonien und Pergamon nach Alexander?",
+      "type": "epoche",
+      "subject": "geschichte",
+      "subtopics": [
+        "antike"
+      ],
+      "summary": [
+        {
+          "text": "Im Hellenismus entstanden aus [[alexander-der-grosse|Alexanders]] Herrschaftsgebiet mehrere Reiche. Handel und kultureller Austausch verbanden Regionen, die politisch getrennt waren.",
+          "sources": [
+            "A2"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "id": "neue-reiche",
+          "heading": "Welche Reiche traten an die Stelle des einen?",
+          "depth": "zusammenhang",
+          "paragraphs": [
+            {
+              "text": "In Ägypten regierten die Ptolemäer, in Makedonien die Antigoniden. In Teilen Vorderasiens herrschten die Seleukiden. Aus ihrem Machtbereich löste sich unter anderem das Königreich Pergamon. Wer diese Namen auf einer Karte liest, sieht, wie sich aus dem Kampf um Alexanders Nachfolge eine neue politische Ordnung entwickelte.",
+              "sources": [
+                "A2"
+              ]
+            }
+          ]
+        }
+      ],
+      "aliases": [
+        "Hellenistische Zeit",
+        "Hellenistic period",
+        "Diadochenreiche"
+      ],
+      "tags": [
+        "Ptolemäer",
+        "Antigoniden",
+        "Seleukiden",
+        "Pergamon",
+        "Diadochen"
+      ],
+      "facets": {
+        "historischer-staat": [
+          "Ptolemäerreich",
+          "Makedonien",
+          "Seleukidenreich",
+          "Pergamon"
+        ],
+        "heutige-region": [
+          "Ägypten",
+          "Griechenland",
+          "Vorderasien"
+        ],
+        "kulturraum": [
+          "Griechische Welt"
+        ],
+        "herrschaftsform": [
+          "Monarchie"
+        ]
+      },
+      "periods": [
+        {
+          "start": {
+            "year": -323
+          },
+          "end": {
+            "year": -323
+          },
+          "label": "Beginn nach Alexanders Tod",
+          "uncertainty": "Das Ende der Epoche ist hier noch nicht eingetragen, weil der Startbestand dafür keinen Beleg nennt."
+        }
+      ],
+      "related": [
+        {
+          "articleId": "alexander-der-grosse",
+          "reason": "Der Ausgangspunkt der neuen Reiche"
+        },
+        {
+          "articleId": "karthago",
+          "reason": "Zur gleichen Welt gehörte im Westen eine andere Macht"
+        }
+      ],
+      "origin": "Startbestand",
+      "contentAsOf": "2026-12-28"
+    },
+    {
+      "id": "napoleon-bonaparte",
+      "revision": 1,
+      "title": "Napoleon Bonaparte",
+      "question": "War Napoleon schon vor seiner Krönung Kaiser?",
+      "type": "person",
+      "subject": "geschichte",
+      "subtopics": [
+        "langes-19-jahrhundert"
+      ],
+      "summary": [
+        {
+          "text": "Ja. Der französische Senat übertrug ihm am 18. Mai 1804 die Kaiserwürde. Die berühmte Krönung in der Pariser Kathedrale Notre-Dame folgte erst am 2. Dezember.",
+          "sources": [
+            "N1",
+            "N2"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "id": "vom-konsul-zum-kaiser",
+          "heading": "Wie wurde aus dem Ersten Konsul ein erblicher Kaiser?",
+          "depth": "zusammenhang",
+          "paragraphs": [
+            {
+              "text": "Schon 1799 hatte Napoleon nach einem Staatsstreich als Erster Konsul die Führung übernommen. 1802 wurde er Konsul auf Lebenszeit. 1804 wurde die Kaiserwürde in seiner Familie erblich. Die Krönung machte den Wandel öffentlich sichtbar. 1815 verlor Napoleon die Schlacht bei Waterloo und dankte erneut ab.",
+              "sources": [
+                "N1",
+                "N2",
+                "N3"
+              ]
+            }
+          ]
+        }
+      ],
+      "aliases": [
+        "Napoleon",
+        "Napoléon",
+        "Napoléon Bonaparte",
+        "Napoleon I."
+      ],
+      "tags": [
+        "Kaiser",
+        "Konsul",
+        "Waterloo",
+        "Staatsstreich",
+        "Krönung"
+      ],
+      "facets": {
+        "land": [
+          "Frankreich"
+        ],
+        "historischer-staat": [
+          "Erste Französische Republik",
+          "Erstes Französisches Kaiserreich"
+        ],
+        "heutige-region": [
+          "Frankreich"
+        ],
+        "kulturraum": [
+          "Westeuropa"
+        ],
+        "herrschaftsform": [
+          "Monarchie",
+          "Republik"
+        ]
+      },
+      "periods": [
+        {
+          "start": {
+            "year": 1799
+          },
+          "end": {
+            "year": 1815
+          },
+          "label": "Vom Staatsstreich bis Waterloo"
+        }
+      ],
+      "related": [
+        {
+          "articleId": "roemische-republik",
+          "reason": "Woher der Titel „Konsul“ stammt und was er dort bedeutete"
+        },
+        {
+          "articleId": "alexander-der-grosse",
+          "reason": "Persönliche Herrschaft und die Frage der Nachfolge"
+        },
+        {
+          "articleId": "claude-monet",
+          "reason": "Ein Sprung in die französische Kunst am Ende desselben Jahrhunderts"
+        }
+      ],
+      "origin": "Startbestand",
+      "contentAsOf": "2026-12-28",
+      "review": {
+        "date": "2026-12-28",
+        "method": "KI-gestützter Abgleich mit allen genannten Quellen, keine fachliche Begutachtung"
+      }
+    },
+    {
+      "id": "konstruktives-misstrauensvotum",
+      "revision": 1,
+      "title": "Konstruktives Misstrauensvotum",
+      "question": "Kann der Bundestag einen Kanzler abwählen, obwohl sich die Mehrheit auf keinen Nachfolger einigen kann?",
+      "type": "verfahren",
+      "subject": "politik-recht",
+      "subtopics": [
+        "verfassungen",
+        "institutionen"
+      ],
+      "summary": [
+        {
+          "text": "Nein. Beim konstruktiven Misstrauensvotum muss der Bundestag im selben Schritt einen Nachfolger wählen. Artikel 67 des Grundgesetzes verlangt dafür die Mehrheit der Mitglieder des Bundestages.",
+          "sources": [
+            "P1",
+            "P2"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "id": "ablauf",
+          "heading": "Was geschieht zwischen Antrag und Ernennung?",
+          "depth": "zusammenhang",
+          "paragraphs": [
+            {
+              "text": "Zwischen Antrag und Wahl müssen 48 Stunden liegen. Wählt der Bundestag den Nachfolger mit der erforderlichen Mehrheit und ersucht den Bundespräsidenten um den Wechsel, muss dieser den bisherigen Kanzler entlassen und den Gewählten ernennen. „Konstruktiv“ beschreibt genau diese Verbindung von Abwahl und Neubildung einer Mehrheit.",
+              "sources": [
+                "P1",
+                "P2"
+              ]
+            }
+          ]
+        }
+      ],
+      "aliases": [
+        "Misstrauensvotum",
+        "Kanzlersturz",
+        "Artikel 67 Grundgesetz",
+        "Art. 67 GG"
+      ],
+      "tags": [
+        "Bundestag",
+        "Bundeskanzler",
+        "Grundgesetz",
+        "Kanzlermehrheit"
+      ],
+      "facets": {
+        "land": [
+          "Deutschland"
+        ],
+        "ebene": [
+          "Bund"
+        ],
+        "institution": [
+          "Bundestag",
+          "Bundeskanzler",
+          "Bundespräsident"
+        ]
+      },
+      "periods": [],
+      "related": [
+        {
+          "articleId": "vertrauensfrage",
+          "reason": "Hier geht die Initiative vom Kanzler aus"
+        },
+        {
+          "articleId": "politics-und-policy",
+          "reason": "Englische Begriffe für Machtfrage und Sachfrage"
+        }
+      ],
+      "origin": "Startbestand",
+      "contentAsOf": "2026-12-28"
+    },
+    {
+      "id": "vertrauensfrage",
+      "revision": 1,
+      "title": "Vertrauensfrage",
+      "question": "Führt eine verlorene Vertrauensfrage automatisch zu Neuwahlen?",
+      "type": "verfahren",
+      "subject": "politik-recht",
+      "subtopics": [
+        "verfassungen",
+        "institutionen"
+      ],
+      "summary": [
+        {
+          "text": "Nein. Der Bundeskanzler beantragt, dass ihm der Bundestag das Vertrauen ausspricht. Erreicht er die Mehrheit der Mitglieder nicht, kann er dem Bundespräsidenten die Auflösung des Bundestages vorschlagen.",
+          "sources": [
+            "P3",
+            "P4"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "id": "nach-der-niederlage",
+          "heading": "Was folgt auf eine verlorene Abstimmung?",
+          "depth": "zusammenhang",
+          "paragraphs": [
+            {
+              "text": "Der Bundespräsident kann den Bundestag innerhalb von 21 Tagen auflösen. Das Auflösungsrecht erlischt, sobald der Bundestag mit der Mehrheit seiner Mitglieder einen anderen Kanzler wählt. Zwischen dem Vertrauensantrag und der Abstimmung müssen 48 Stunden liegen. Zum Vergleich geht beim [[konstruktives-misstrauensvotum|konstruktiven Misstrauensvotum]] die Initiative vom Parlament aus.",
+              "sources": [
+                "P1",
+                "P3",
+                "P4"
+              ]
+            }
+          ]
+        }
+      ],
+      "aliases": [
+        "Artikel 68 Grundgesetz",
+        "Art. 68 GG",
+        "Vertrauensvotum"
+      ],
+      "tags": [
+        "Bundestag",
+        "Bundeskanzler",
+        "Neuwahlen",
+        "Grundgesetz",
+        "Auflösung"
+      ],
+      "facets": {
+        "land": [
+          "Deutschland"
+        ],
+        "ebene": [
+          "Bund"
+        ],
+        "institution": [
+          "Bundestag",
+          "Bundeskanzler",
+          "Bundespräsident"
+        ]
+      },
+      "periods": [],
+      "related": [
+        {
+          "articleId": "konstruktives-misstrauensvotum",
+          "reason": "Das Gegenstück, bei dem das Parlament handelt"
+        },
+        {
+          "articleId": "roemische-republik",
+          "reason": "Machtbegrenzung durch Vetorecht und kurze Amtszeit"
+        }
+      ],
+      "origin": "Startbestand",
+      "contentAsOf": "2026-12-28"
+    },
+    {
+      "id": "ambivalent",
+      "revision": 1,
+      "title": "Ambivalent",
+      "question": "Wie kann man sich über etwas freuen und zugleich davor zurückschrecken?",
+      "type": "wort",
+      "subject": "deutsch",
+      "subtopics": [
+        "bedeutung-herkunft",
+        "verwechselbare-begriffe"
+      ],
+      "summary": [
+        {
+          "text": "„Ambivalent“ beschreibt zwiespältige, in sich widersprüchliche Empfindungen oder Bewertungen. Das Wort geht auf lateinische Bestandteile zurück, die auf zwei Seiten und Stärke verweisen.",
+          "sources": [
+            "D1"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "id": "abgrenzung",
+          "heading": "Ambivalent oder mehrdeutig?",
+          "depth": "zusammenhang",
+          "paragraphs": [
+            {
+              "text": "„Ich stehe dem Umzug ambivalent gegenüber. Ich freue mich aufs Meer und werde meine Freunde vermissen.“",
+              "sources": [
+                "D1"
+              ],
+              "lead": "Beispiel.",
+              "kind": "beispiel"
+            },
+            {
+              "text": "Eine Aussage, die man auf zwei Arten verstehen kann, ist dagegen „mehrdeutig“. Die erste Formulierung beschreibt die Haltung einer Person, die zweite die möglichen Lesarten eines Satzes.",
+              "sources": [
+                "D1",
+                "D2"
+              ]
+            }
+          ]
+        }
+      ],
+      "aliases": [
+        "Ambivalenz",
+        "zwiespältig"
+      ],
+      "tags": [
+        "Fremdwort",
+        "mehrdeutig",
+        "ambigue"
+      ],
+      "facets": {
+        "wortart": [
+          "Adjektiv"
+        ]
+      },
+      "periods": [],
+      "related": [
+        {
+          "articleId": "eventually",
+          "reason": "Noch ein Wort, bei dem ein kleiner Unterschied die Aussage kippt"
+        },
+        {
+          "articleId": "politics-und-policy",
+          "reason": "Zwei englische Wörter, wo Deutsch nur eines hat"
+        }
+      ],
+      "origin": "Startbestand",
+      "contentAsOf": "2026-12-28",
+      "review": {
+        "date": "2026-12-28",
+        "method": "KI-gestützter Abgleich mit allen genannten Quellen, keine fachliche Begutachtung"
+      }
+    },
+    {
+      "id": "eventually",
+      "revision": 1,
+      "title": "Eventually",
+      "question": "Was bedeutet „The committee eventually agreed“?",
+      "type": "wort",
+      "subject": "englisch",
+      "subtopics": [
+        "falsche-freunde"
+      ],
+      "summary": [
+        {
+          "text": "Der Ausschuss hat sich schließlich geeinigt. „Eventually“ lässt offen, wie lange es dauerte. Im Beispielsatz steht das Ergebnis fest. Das deutsche „eventuell“ lässt dagegen das Ergebnis offen.",
+          "sources": [
+            "E1",
+            "E2"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "id": "verhandlung",
+          "heading": "Zeitpunkt oder Wahrscheinlichkeit?",
+          "depth": "zusammenhang",
+          "paragraphs": [
+            {
+              "text": "„We eventually reached a deal“ lässt sich mit „Wir haben uns schließlich geeinigt“ übersetzen. Wer sagt „We could possibly reach a deal“, hält eine Einigung für möglich. Beim Lesen hilft die Frage, ob es um den Zeitpunkt oder die Wahrscheinlichkeit geht.",
+              "sources": [
+                "E1",
+                "E2"
+              ],
+              "lead": "Zwei Sätze aus einer Verhandlung.",
+              "kind": "beispiel"
+            }
+          ]
+        }
+      ],
+      "aliases": [
+        "eventuell",
+        "schließlich",
+        "possibly"
+      ],
+      "tags": [
+        "False friend",
+        "Falscher Freund",
+        "Übersetzung"
+      ],
+      "facets": {
+        "wortart": [
+          "Adverb"
+        ],
+        "fachgebiet": [
+          "Allgemeinsprache"
+        ]
+      },
+      "periods": [],
+      "related": [
+        {
+          "articleId": "politics-und-policy",
+          "reason": "Der nächste Stolperstein in englischen Nachrichten"
+        },
+        {
+          "articleId": "ambivalent",
+          "reason": "Bedeutungsnuancen im Deutschen"
+        }
+      ],
+      "origin": "Startbestand",
+      "contentAsOf": "2026-12-28",
+      "review": {
+        "date": "2026-12-28",
+        "method": "KI-gestützter Abgleich mit allen genannten Quellen, keine fachliche Begutachtung"
+      }
+    },
+    {
+      "id": "politics-und-policy",
+      "revision": 1,
+      "title": "Politics und policy",
+      "question": "Warum hat Englisch für „Politik“ zwei so nützliche Wörter?",
+      "type": "wort",
+      "subject": "englisch",
+      "subtopics": [
+        "politik-medien",
+        "bedeutungsnuancen"
+      ],
+      "summary": [
+        {
+          "text": "„Politics“ kann den Streit um Macht, Einfluss und Mehrheiten bezeichnen. Eine „policy“ beschreibt eine inhaltliche Linie oder einen Handlungsplan. Auch ein Unternehmen kann eine „policy“ haben.",
+          "sources": [
+            "E3",
+            "E4"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "id": "beide-ebenen",
+          "heading": "Wie klingt der Unterschied in einem Satz?",
+          "depth": "zusammenhang",
+          "paragraphs": [
+            {
+              "text": "„Coalition politics shaped the new housing policy.“ Auf Deutsch etwa „Das Ringen in der Koalition prägte die neue Wohnungspolitik.“ Wer in einem englischen Kommentar „the politics of climate policy“ liest, kann die beiden Ebenen auseinanderhalten. Es geht um die politischen Auseinandersetzungen rund um die Klimapolitik.",
+              "sources": [
+                "E3",
+                "E4"
+              ],
+              "lead": "Ein Beispiel für beides.",
+              "kind": "beispiel"
+            }
+          ]
+        }
+      ],
+      "aliases": [
+        "politics",
+        "policy",
+        "Politik auf Englisch",
+        "politics vs. policy"
+      ],
+      "tags": [
+        "Politik",
+        "Koalition",
+        "Mediensprache"
+      ],
+      "facets": {
+        "wortart": [
+          "Substantiv"
+        ],
+        "fachgebiet": [
+          "Politik"
+        ]
+      },
+      "periods": [],
+      "related": [
+        {
+          "articleId": "vertrauensfrage",
+          "reason": "Ein klarer Fall von „politics“: Wer hat die Mehrheit?"
+        },
+        {
+          "articleId": "eventually",
+          "reason": "Ein falscher Freund aus denselben Nachrichtentexten"
+        }
+      ],
+      "origin": "Startbestand",
+      "contentAsOf": "2026-12-28",
+      "review": {
+        "date": "2026-12-28",
+        "method": "KI-gestützter Abgleich mit allen genannten Quellen, keine fachliche Begutachtung"
+      }
+    },
+    {
+      "id": "impressionismus",
+      "revision": 1,
+      "title": "Impressionismus",
+      "question": "Warum wirkten manche Bilder auf Zeitgenossen unfertig?",
+      "type": "stil",
+      "subject": "kunst-kultur",
+      "subtopics": [
+        "epochen-stile"
+      ],
+      "summary": [
+        {
+          "text": "Bei der Ausstellung von 1874 spottete der Kritiker Louis Leroy über [[claude-monet|Claude Monets]] „Impression, Sonnenaufgang“. Für ihn hatte das Bild den Charakter einer Skizze. Aus dem Spott entwickelte sich der Name der Kunstrichtung.",
+          "sources": [
+            "U1",
+            "U2"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "id": "zweiter-blick",
+          "heading": "Worauf lohnt sich der zweite Blick?",
+          "depth": "zusammenhang",
+          "paragraphs": [
+            {
+              "text": "Achte auf kurze, voneinander abgesetzte Pinselstriche und die Farben in den Schatten. Viele Impressionisten setzten auch dort farbige Akzente. Aus der Nähe bleiben einzelne Striche sichtbar. Mit Abstand lässt sich beobachten, wie sie zu Lichtreflexen oder Formen zusammenfinden. Ein scheinbar flüchtiger Eindruck konnte sorgfältig komponiert sein.",
+              "sources": [
+                "U1"
+              ]
+            }
+          ]
+        }
+      ],
+      "aliases": [
+        "Impressionisten",
+        "Impressionism",
+        "Impression, Sonnenaufgang"
+      ],
+      "tags": [
+        "Louis Leroy",
+        "Pinselstrich",
+        "Licht",
+        "Malerei"
+      ],
+      "facets": {
+        "land": [
+          "Frankreich"
+        ],
+        "kulturraum": [
+          "Westeuropa"
+        ],
+        "technik": [
+          "Malerei"
+        ],
+        "werktyp": [
+          "Gemälde"
+        ]
+      },
+      "periods": [
+        {
+          "start": {
+            "year": 1874
+          },
+          "end": {
+            "year": 1874
+          },
+          "label": "Ausstellung, die dem Stil den Namen gab"
+        }
+      ],
+      "related": [
+        {
+          "articleId": "claude-monet",
+          "reason": "Wie Monet Licht an einer einzigen Fassade untersuchte"
+        },
+        {
+          "articleId": "jahreszeiten",
+          "reason": "Warum sich der Sonnenstand im Jahr überhaupt ändert"
+        }
+      ],
+      "origin": "Startbestand",
+      "contentAsOf": "2026-12-28"
+    },
+    {
+      "id": "claude-monet",
+      "revision": 1,
+      "title": "Claude Monet",
+      "question": "Weshalb malte Monet dieselbe Kathedrale immer wieder?",
+      "type": "person",
+      "subject": "kunst-kultur",
+      "subtopics": [
+        "kuenstler"
+      ],
+      "summary": [
+        {
+          "text": "An der Fassade der Kathedrale von Rouen untersuchte Monet, wie sich der Eindruck eines Gebäudes mit dem Tageslicht verändert. Die Architektur blieb weitgehend gleich. Farben, Schatten und sichtbare Konturen wechselten.",
+          "sources": [
+            "U2"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "id": "arbeit-an-der-serie",
+          "heading": "Wie arbeitete er an so vielen Bildern zugleich?",
+          "depth": "zusammenhang",
+          "paragraphs": [
+            {
+              "text": "1892 und 1893 arbeitete er gegenüber der Westfassade an mehreren Leinwänden. Wenn das Licht wechselte, wechselte er das Bild. 1894 überarbeitete er die Gemälde. Wer zwei Fassungen vergleicht, kann sich zunächst eine einzige Stelle am Portal aussuchen und beobachten, wie sich derselbe Stein unter anderem Licht verändert.",
+              "sources": [
+                "U2"
+              ]
+            }
+          ]
+        }
+      ],
+      "aliases": [
+        "Monet",
+        "Kathedrale von Rouen"
+      ],
+      "tags": [
+        "Maler",
+        "Serie",
+        "Licht",
+        "Rouen"
+      ],
+      "facets": {
+        "land": [
+          "Frankreich"
+        ],
+        "heutige-region": [
+          "Frankreich"
+        ],
+        "kulturraum": [
+          "Westeuropa"
+        ],
+        "technik": [
+          "Malerei"
+        ],
+        "werktyp": [
+          "Gemälde"
+        ]
+      },
+      "periods": [
+        {
+          "start": {
+            "year": 1840
+          },
+          "end": {
+            "year": 1926
+          },
+          "label": "Lebenszeit"
+        }
+      ],
+      "related": [
+        {
+          "articleId": "impressionismus",
+          "reason": "Woher der Name der Kunstrichtung kommt"
+        },
+        {
+          "articleId": "napoleon-bonaparte",
+          "reason": "Frankreich zu Beginn des Jahrhunderts"
+        }
+      ],
+      "origin": "Startbestand",
+      "contentAsOf": "2026-12-28"
+    },
+    {
+      "id": "natuerliche-selektion",
+      "revision": 1,
+      "title": "Natürliche Selektion",
+      "question": "Wie kann sich eine Population verändern, obwohl jedes einzelne Tier seine Farbe behält?",
+      "type": "prozess",
+      "subject": "biologie",
+      "subtopics": [
+        "evolution"
+      ],
+      "summary": [
+        {
+          "text": "Wenn sich Tiere in einem erblichen Merkmal unterscheiden und manche Varianten unter den örtlichen Bedingungen im Mittel mehr Nachkommen hinterlassen, können diese Varianten über Generationen häufiger werden.",
+          "sources": [
+            "B1"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "id": "birkenspanner",
+          "heading": "Warum hängt die passende Farbe von der Umgebung ab?",
+          "depth": "zusammenhang",
+          "paragraphs": [
+            {
+              "text": "Auf heller Baumrinde sind helle Birkenspanner für Vögel schwerer zu entdecken. Auf dunkler Rinde kann sich der Vorteil umkehren. Wenn die besser getarnten Falter dadurch häufiger zur Fortpflanzung kommen, verschiebt sich über Generationen der Anteil der Farbvarianten. Die passende Farbe hängt also von der Umgebung ab.",
+              "sources": [
+                "B1",
+                "B2"
+              ],
+              "lead": "Ein vereinfachtes Beispiel."
+            }
+          ]
+        }
+      ],
+      "aliases": [
+        "Selektion",
+        "Natürliche Auslese",
+        "Natural selection"
+      ],
+      "tags": [
+        "Birkenspanner",
+        "Evolution",
+        "Tarnung",
+        "Vererbung",
+        "Population"
+      ],
+      "facets": {
+        "organismus": [
+          "Tiere"
+        ],
+        "organisationsebene": [
+          "Population"
+        ]
+      },
+      "periods": [],
+      "related": [
+        {
+          "articleId": "jahreszeiten",
+          "reason": "Ein weiterer Naturvorgang, den ein Gedankenexperiment klärt"
+        },
+        {
+          "articleId": "inflation",
+          "reason": "Auch hier täuscht der Blick auf den Einzelfall: Es zählt der Durchschnitt"
+        }
+      ],
+      "origin": "Startbestand",
+      "contentAsOf": "2026-12-28",
+      "review": {
+        "date": "2026-12-28",
+        "method": "KI-gestützter Abgleich mit allen genannten Quellen, keine fachliche Begutachtung"
+      }
+    },
+    {
+      "id": "inflation",
+      "revision": 1,
+      "title": "Inflation",
+      "question": "Warum bleibt der Einkauf teuer, obwohl die Inflation sinkt?",
+      "type": "begriff",
+      "subject": "wirtschaft",
+      "subtopics": [
+        "geld-preise"
+      ],
+      "summary": [
+        {
+          "text": "Die Inflationsrate gibt an, wie stark sich das allgemeine Preisniveau gegenüber einem Vergleichszeitraum verändert hat. Solange die Rate positiv ist, steigt das Preisniveau weiter. Einzelne Produkte können gleichzeitig günstiger werden.",
+          "sources": [
+            "W1",
+            "W2"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "id": "warenkorb",
+          "heading": "Was macht eine sinkende Rate mit den Preisen?",
+          "depth": "zusammenhang",
+          "paragraphs": [
+            {
+              "text": "Ein Warenkorb kostet anfangs 100 Euro. Nach zehn Prozent Teuerung sind es 110 Euro. Steigt sein Preis im folgenden Jahr um zwei Prozent, kostet er 112,20 Euro. Die Rate ist gesunken und der Warenkorb kostet nochmals 2,20 Euro mehr.",
+              "sources": [
+                "W1",
+                "W2"
+              ],
+              "lead": "Rechenbeispiel mit fiktiven Preisen.",
+              "kind": "beispiel"
+            },
+            {
+              "text": "Im deutschen Verbraucherpreisindex fließen die Güter nach ihrem Anteil an den Konsumausgaben gewichtet ein.",
+              "sources": [
+                "W1",
+                "W2"
+              ]
+            }
+          ]
+        }
+      ],
+      "aliases": [
+        "Teuerung",
+        "Inflationsrate",
+        "Preissteigerung"
+      ],
+      "tags": [
+        "Verbraucherpreisindex",
+        "Warenkorb",
+        "Kaufkraft"
+      ],
+      "facets": {
+        "land": [
+          "Deutschland"
+        ],
+        "kennzahl": [
+          "Verbraucherpreise"
+        ]
+      },
+      "periods": [],
+      "related": [
+        {
+          "articleId": "natuerliche-selektion",
+          "reason": "Noch ein Fall, in dem Einzelnes und Durchschnitt auseinanderfallen"
+        },
+        {
+          "articleId": "politics-und-policy",
+          "reason": "Vokabular für englische Wirtschaftsnachrichten"
+        }
+      ],
+      "origin": "Startbestand",
+      "contentAsOf": "2026-12-28",
+      "dataSeries": [
+        {
+          "provider": "worldbank",
+          "indicator": "FP.CPI.TOTL.ZG",
+          "country": "DEU",
+          "countryLabel": "Deutschland",
+          "label": "Inflation, Verbraucherpreise (jährlich)",
+          "unit": "%",
+          "sourceNote": "Weltbank als Plattform, Internationaler Währungsfonds (IWF) als Quelle der Reihe",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.de",
+          "pageUrl": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=DE",
+          "caveat": "Jahreswert. Er ist nicht mit der monatlichen Vorjahresrate des Statistischen Bundesamts zu verwechseln."
+        }
+      ],
+      "review": {
+        "date": "2026-12-28",
+        "method": "KI-gestützter Abgleich mit allen genannten Quellen, keine fachliche Begutachtung"
+      }
+    },
+    {
+      "id": "jahreszeiten",
+      "revision": 1,
+      "title": "Jahreszeiten",
+      "question": "Warum beginnt in Australien der Sommer, wenn in Deutschland Winter ist?",
+      "type": "phaenomen",
+      "subject": "geografie-astronomie",
+      "subtopics": [
+        "erde",
+        "sonnensystem"
+      ],
+      "summary": [
+        {
+          "text": "Die Erdachse ist geneigt. Während die Erde um die Sonne kreist, ist mal die Nordhalbkugel und mal die Südhalbkugel der Sonne zugeneigt. Auf der zugeneigten Seite treffen die Sonnenstrahlen in den mittleren Breiten steiler auf den Boden.",
+          "sources": [
+            "G1",
+            "G2"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "id": "gedankenexperiment",
+          "heading": "Warum liegt es nicht an der Entfernung zur Sonne?",
+          "depth": "zusammenhang",
+          "paragraphs": [
+            {
+              "text": "Wäre vor allem die wechselnde Entfernung zur Sonne für unsere Jahreszeiten verantwortlich, müssten beide Halbkugeln etwa gleichzeitig Sommer haben. Sie bewegen sich schließlich gemeinsam um die Sonne. Gerade der entgegengesetzte Jahresverlauf auf den beiden Halbkugeln macht die Bedeutung der Achsneigung anschaulich.",
+              "sources": [
+                "G1",
+                "G2"
+              ],
+              "lead": "Ein Gedankenexperiment."
+            }
+          ]
+        }
+      ],
+      "aliases": [
+        "Sommer und Winter",
+        "Seasons",
+        "Erdachse"
+      ],
+      "tags": [
+        "Achsneigung",
+        "Nordhalbkugel",
+        "Südhalbkugel",
+        "Sonnenstand"
+      ],
+      "facets": {
+        "himmelskoerper": [
+          "Erde",
+          "Sonne"
+        ]
+      },
+      "periods": [],
+      "related": [
+        {
+          "articleId": "impressionismus",
+          "reason": "Licht im Wechsel, aus der Sicht der Malerei"
+        },
+        {
+          "articleId": "natuerliche-selektion",
+          "reason": "Wie Umweltbedingungen Lebewesen verändern"
+        }
+      ],
+      "origin": "Startbestand",
+      "contentAsOf": "2026-12-28",
+      "review": {
+        "date": "2026-12-28",
+        "method": "KI-gestützter Abgleich mit allen genannten Quellen, keine fachliche Begutachtung"
+      }
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "vertrauensfrage-misstrauensvotum",
+      "title": "Vertrauensfrage und Misstrauensvotum",
+      "question": "Wer ergreift die Initiative, und was folgt daraus?",
+      "left": {
+        "label": "Vertrauensfrage",
+        "articleId": "vertrauensfrage"
+      },
+      "right": {
+        "label": "Konstruktives Misstrauensvotum",
+        "articleId": "konstruktives-misstrauensvotum"
+      },
+      "rows": [
+        {
+          "aspect": "Wer stellt den Antrag?",
+          "left": {
+            "text": "Der Bundeskanzler. Er beantragt, dass ihm der Bundestag das Vertrauen ausspricht.",
+            "sources": [
+              "P3",
+              "P4"
+            ]
+          },
+          "right": {
+            "text": "Der Bundestag. Die Initiative geht vom Parlament aus.",
+            "sources": [
+              "P1",
+              "P2"
+            ]
+          }
+        },
+        {
+          "aspect": "Welche Mehrheit zählt?",
+          "left": {
+            "text": "Die Mehrheit der Mitglieder des Bundestages.",
+            "sources": [
+              "P3",
+              "P4"
+            ]
+          },
+          "right": {
+            "text": "Die Mehrheit der Mitglieder des Bundestages, und zwar für einen Nachfolger.",
+            "sources": [
+              "P1",
+              "P2"
+            ]
+          }
+        },
+        {
+          "aspect": "Welche Frist gilt vor der Abstimmung?",
+          "left": {
+            "text": "48 Stunden zwischen Antrag und Abstimmung.",
+            "sources": [
+              "P3"
+            ]
+          },
+          "right": {
+            "text": "48 Stunden zwischen Antrag und Wahl.",
+            "sources": [
+              "P1"
+            ]
+          }
+        },
+        {
+          "aspect": "Was ist die Rechtsfolge?",
+          "left": {
+            "text": "Wird die Mehrheit verfehlt, kann der Kanzler die Auflösung des Bundestages vorschlagen. Der Bundespräsident kann innerhalb von 21 Tagen auflösen.",
+            "sources": [
+              "P3",
+              "P4"
+            ]
+          },
+          "right": {
+            "text": "Der Bundespräsident muss den bisherigen Kanzler entlassen und den Gewählten ernennen.",
+            "sources": [
+              "P1",
+              "P2"
+            ]
+          }
+        },
+        {
+          "aspect": "Kommt es zu Neuwahlen?",
+          "left": {
+            "text": "Nicht automatisch. Das Auflösungsrecht erlischt, sobald der Bundestag mit der Mehrheit seiner Mitglieder einen anderen Kanzler wählt.",
+            "sources": [
+              "P3"
+            ]
+          },
+          "right": {
+            "text": "Nein. Derselbe Bundestag wählt den Nachfolger.",
+            "sources": [
+              "P1",
+              "P2"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "politics-policy",
+      "title": "„Politics“ und „policy“",
+      "question": "Geht es um Macht oder um Inhalt?",
+      "left": {
+        "label": "politics",
+        "articleId": "politics-und-policy"
+      },
+      "right": {
+        "label": "policy",
+        "articleId": "politics-und-policy"
+      },
+      "rows": [
+        {
+          "aspect": "Worum geht es?",
+          "left": {
+            "text": "Um den Streit um Macht, Einfluss und Mehrheiten.",
+            "sources": [
+              "E3"
+            ]
+          },
+          "right": {
+            "text": "Um eine inhaltliche Linie oder einen Handlungsplan.",
+            "sources": [
+              "E4"
+            ]
+          }
+        },
+        {
+          "aspect": "Im Satz",
+          "left": {
+            "text": "„Coalition politics shaped …“ – das Ringen in der Koalition prägte …",
+            "sources": [
+              "E3"
+            ]
+          },
+          "right": {
+            "text": "„… the new housing policy.“ – … die neue Wohnungspolitik.",
+            "sources": [
+              "E4"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "eventually-eventuell",
+      "title": "„Eventually“ und „eventuell“",
+      "question": "Zeitpunkt oder Wahrscheinlichkeit?",
+      "left": {
+        "label": "eventually",
+        "articleId": "eventually"
+      },
+      "right": {
+        "label": "eventuell (possibly)",
+        "articleId": "eventually"
+      },
+      "rows": [
+        {
+          "aspect": "Was bleibt offen?",
+          "left": {
+            "text": "Wie lange es dauerte.",
+            "sources": [
+              "E1"
+            ]
+          },
+          "right": {
+            "text": "Ob es überhaupt dazu kommt.",
+            "sources": [
+              "E2"
+            ]
+          }
+        },
+        {
+          "aspect": "Im Satz",
+          "left": {
+            "text": "„We eventually reached a deal.“ – Wir haben uns schließlich geeinigt.",
+            "sources": [
+              "E1"
+            ]
+          },
+          "right": {
+            "text": "„We could possibly reach a deal.“ – Eine Einigung ist möglich.",
+            "sources": [
+              "E2"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "timelines": [
+    {
+      "id": "zweiter-punischer-krieg-verlauf",
+      "title": "Zweiter Punischer Krieg",
+      "question": "Vier Daten, zwei Wendepunkte",
+      "events": [
+        {
+          "date": {
+            "year": -218
+          },
+          "title": "Hannibal überquert die Alpen",
+          "text": "Der Krieg beginnt. Von der Iberischen Halbinsel aus führt Hannibal sein Heer nach Italien.",
+          "sources": [
+            "K2"
+          ],
+          "articleId": "hannibal"
+        },
+        {
+          "date": {
+            "year": -216
+          },
+          "title": "Schlacht von Cannae",
+          "text": "Hannibal kesselt ein römisches Heer in Süditalien ein. Die meisten Verbündeten halten zu Rom.",
+          "sources": [
+            "K2",
+            "K3"
+          ],
+          "articleId": "schlacht-von-cannae"
+        },
+        {
+          "date": {
+            "year": -202
+          },
+          "title": "Schlacht bei Zama",
+          "text": "Nach Scipios Angriff in Nordafrika unterliegt Hannibal.",
+          "sources": [
+            "K2"
+          ],
+          "articleId": "hannibal"
+        },
+        {
+          "date": {
+            "year": -201
+          },
+          "title": "Friedensschluss",
+          "text": "Der Krieg endet. Karthagos militärischer Handlungsspielraum wird stark eingeschränkt.",
+          "sources": [
+            "K2",
+            "K3"
+          ],
+          "articleId": "karthago"
+        }
+      ]
+    },
+    {
+      "id": "napoleons-aufstieg-und-sturz",
+      "title": "Napoleon: Aufstieg und Sturz",
+      "question": "Vom Staatsstreich bis Waterloo",
+      "events": [
+        {
+          "date": {
+            "year": 1799
+          },
+          "title": "Staatsstreich",
+          "text": "Napoleon übernimmt als Erster Konsul die Führung.",
+          "sources": [
+            "N3"
+          ],
+          "articleId": "napoleon-bonaparte"
+        },
+        {
+          "date": {
+            "year": 1802
+          },
+          "title": "Konsul auf Lebenszeit",
+          "text": "Das Amt verliert seine zeitliche Begrenzung.",
+          "sources": [
+            "N1",
+            "N3"
+          ]
+        },
+        {
+          "date": {
+            "year": 1804,
+            "month": 5,
+            "day": 18
+          },
+          "title": "Kaiserwürde",
+          "text": "Der Senat überträgt Napoleon die Kaiserwürde. Sie wird in seiner Familie erblich.",
+          "sources": [
+            "N1"
+          ]
+        },
+        {
+          "date": {
+            "year": 1804,
+            "month": 12,
+            "day": 2
+          },
+          "title": "Krönung in Notre-Dame",
+          "text": "Die Zeremonie macht den Wandel öffentlich sichtbar.",
+          "sources": [
+            "N1",
+            "N2"
+          ]
+        },
+        {
+          "date": {
+            "year": 1815
+          },
+          "title": "Waterloo",
+          "text": "Napoleon verliert die Schlacht und dankt erneut ab.",
+          "sources": [
+            "N2",
+            "N3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "monets-kathedralen",
+      "title": "Monets Kathedralen",
+      "question": "Von der ersten Leinwand zur fertigen Serie",
+      "events": [
+        {
+          "date": {
+            "year": 1892
+          },
+          "title": "Arbeit vor der Westfassade",
+          "text": "1892 und 1893 malt Monet gegenüber der Kathedrale von Rouen an mehreren Leinwänden. Wechselt das Licht, wechselt er das Bild.",
+          "sources": [
+            "U2"
+          ],
+          "end": {
+            "year": 1893
+          },
+          "articleId": "claude-monet"
+        },
+        {
+          "date": {
+            "year": 1894
+          },
+          "title": "Überarbeitung",
+          "text": "Monet überarbeitet die Gemälde.",
+          "sources": [
+            "U2"
+          ],
+          "articleId": "claude-monet"
+        }
+      ]
+    }
+  ]
+}
