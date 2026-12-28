@@ -7,6 +7,14 @@ plugins {
     alias(libs.plugins.room)
 }
 
+// Gradle lädt die Android-Laufzeit für die Tests vorab. Robolectric braucht dann kein Netz.
+val robolectricAndroid: Configuration by configurations.creating { isTransitive = false }
+val robolectricDir = layout.buildDirectory.dir("robolectric")
+val prepareRobolectric by tasks.registering(Sync::class) {
+    from(robolectricAndroid)
+    into(robolectricDir)
+}
+
 android {
     namespace = "de.wissensatlas.app"
     compileSdk = 36
@@ -46,6 +54,9 @@ android {
                 it.maxParallelForks = 2
                 it.systemProperty("wissensatlas.content", rootProject.file("content").absolutePath)
                 it.systemProperty("robolectric.graphicsMode", "NATIVE")
+                it.dependsOn(prepareRobolectric)
+                it.systemProperty("robolectric.offline", "true")
+                it.systemProperty("robolectric.dependency.dir", robolectricDir.get().asFile.absolutePath)
             }
         }
     }
@@ -90,6 +101,7 @@ dependencies {
     testImplementation(platform(libs.compose.bom))
     testImplementation(libs.junit)
     testImplementation(libs.robolectric)
+    robolectricAndroid(libs.robolectric.android)
     testImplementation(libs.okhttp)
     testImplementation(libs.okhttp.mockwebserver)
     testImplementation(libs.okhttp.tls)
