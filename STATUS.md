@@ -15,11 +15,11 @@ Stand: 28.12.2026, Version 0.1.0 (Testversion)
 
 ## Nachgewiesene Tests
 
-**Lokal, simuliert (28.12.2026):** 66 Tests bestanden, 1 absichtlich übersprungen (Live-Test, siehe unten). Lint ohne Befund, APK gebaut. Geprüft sind unter anderem Import, beschädigte und veraltete Pakete, Kanal mit Testserver, Ausfall des Netzes, Neustart, Zeitplan und Bedienabläufe. Bildschirmfotos entstehen in vier Darstellungen und wurden stichprobenartig angesehen.
+**Lokal, simuliert (28.12.2026):** 75 Tests bestanden, 1 absichtlich übersprungen (Live-Test, siehe unten). Lint ohne Befund, APK gebaut. Geprüft sind unter anderem Import, beschädigte und veraltete Pakete, Kanal mit Testserver, Ausfall des Netzes, Neustart, Zeitplan und Bedienabläufe. Bildschirmfotos entstehen in vier Darstellungen, jetzt auch von Filter, Vergleich und Zeitleiste, und wurden stichprobenartig angesehen.
 
 **Mit echtem Dienst:** Der Weltbank-Abruf der App lieferte für Deutschland 2025 den Wert 2,17 Prozent. Die Lizenz CC BY 4.0 bestätigen die Metadaten der Weltbank. Die Wikipedia-Schnittstelle wurde nur von Hand abgefragt, nicht mit dem Code der App.
 
-**GitHub Actions:** noch kein Lauf.
+**GitHub Actions:** [Lauf 52377383042](https://github.com/storiovoice-art/Knowledge/actions/runs/52377383042) vom 28.12.2026 war der erste grüne Lauf und lieferte `Wissensatlas-APK` und `Wissensatlas-Inhalte`. Zwei Läufe davor scheiterten, weil Maven Central die GitHub-Rechner drosselte (HTTP 429). Seitdem lädt der Build zuerst über Googles Spiegel, und die Tests brauchen kein Netz mehr.
 
 **Echtes Gerät:** noch nicht getestet. Offen sind Installation, Bedienung, TalkBack, Hintergrundabruf und Dateiauswahl.
 
@@ -41,6 +41,7 @@ Alle Vergleiche sind KI-gestützt. Kein Text wurde fachlich begutachtet.
 
 ## Offene Punkte
 
+- Das Repository ist öffentlich. Der Auftraggeber hat dem Hochladen am 28.12.2026 zugestimmt. Umstellen geht unter Settings → General → Danger Zone → Change visibility.
 - Die 11 neuen Artikel warten auf die Freigabe des Auftraggebers.
 - Direkte Wikipedia-Treffer brauchen eine Kontaktangabe des Projekts (Einstellungen → Online nachschlagen). Ohne sie öffnet die App den Browser.
 - Der Testschlüssel liegt nur im Zwischenspeicher von GitHub. Für den Dauereinsatz gilt `docs/release-signatur.md`.
@@ -48,4 +49,4 @@ Alle Vergleiche sind KI-gestützt. Kein Text wurde fachlich begutachtet.
 
 ## Nächster Schritt
 
-APK aus dem ersten grünen Lauf auf dem Handy installieren, im Flugmodus öffnen und `erweiterung-1.json` einspielen.
+APK aus dem neuesten grünen Lauf auf dem Handy installieren, im Flugmodus öffnen und `erweiterung-1.json` einspielen.

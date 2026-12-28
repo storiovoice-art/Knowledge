@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "packageId": "wissensatlas-start",
-  "contentVersion": 1,
+  "contentVersion": 2,
   "title": "Startbestand",
   "description": "18 Starttexte mit ihren Belegen.",
   "language": "de",
@@ -2349,7 +2349,7 @@
           "sources": [
             "K2"
           ],
-          "articleId": "hannibal"
+          "articleId": "zweiter-punischer-krieg"
         },
         {
           "date": {

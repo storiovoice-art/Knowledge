@@ -2,6 +2,7 @@ package de.wissensatlas.app
 
 import android.graphics.Bitmap
 import android.graphics.Canvas
+import android.view.inspector.WindowInspector
 import androidx.compose.ui.test.hasScrollAction
 import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
@@ -13,6 +14,7 @@ import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollToNode
 import androidx.compose.ui.test.performTextInput
+import androidx.compose.ui.test.performTextReplacement
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -40,8 +42,11 @@ class ScreenshotTest(private val form: String, qualifiers: String, fontScale: Fl
         rule.waitForIdle()
         val file = File("build/bildschirmfotos/$form-$name.png").apply { parentFile!!.mkdirs() }
         val bitmap = rule.runOnUiThread {
-            val view = rule.activity.window.decorView
-            Bitmap.createBitmap(view.width, view.height, Bitmap.Config.ARGB_8888).also { view.draw(Canvas(it)) }
+            // Auch Fenster über der Seite mitzeichnen, etwa Filter und Quellenansicht.
+            val base = rule.activity.window.decorView
+            Bitmap.createBitmap(base.width, base.height, Bitmap.Config.ARGB_8888).also { image ->
+                WindowInspector.getGlobalWindowViews().forEach { it.draw(Canvas(image)) }
+            }
         }
         file.outputStream().use { bitmap.compress(Bitmap.CompressFormat.PNG, 100, it) }
     }
@@ -65,6 +70,16 @@ class ScreenshotTest(private val form: String, qualifiers: String, fontScale: Fl
         rule.onNodeWithContentDescription("Suchbegriff").performTextInput("Rom")
         waitFor("4 Artikel")
         shot("04-suche")
+        rule.onAllNodesWithText("Filtern").onFirst().performClick()
+        waitFor("Zeitraum")
+        shot("09-filter")
+    }
+
+    @Test fun artikel() {
+        waitFor("Entdecken")
+        tab("Suche")
+        rule.onNodeWithContentDescription("Suchbegriff").performTextInput("Rom")
+        waitFor("4 Artikel")
         open("Warum gab Rom nach Cannae nicht auf?")
         waitFor("Min. Lesezeit")
         shot("05-artikel-oben")
@@ -76,6 +91,24 @@ class ScreenshotTest(private val form: String, qualifiers: String, fontScale: Fl
         tab("Entdecken")
         rule.onNodeWithContentDescription("Einstellungen").performClick()
         shot("08-einstellungen")
+    }
+
+    @Test fun vergleichUndZeitleiste() {
+        waitFor("Entdecken")
+        tab("Suche")
+        rule.onNodeWithContentDescription("Suchbegriff").performTextInput("Vertrauensfrage")
+        waitFor("Vergleich: Vertrauensfrage")
+        open("Vergleich: Vertrauensfrage")
+        waitFor("Wer stellt den Antrag?")
+        shot("10-vergleich")
+        rule.onNodeWithContentDescription("Zurück").performClick()
+        rule.onNodeWithContentDescription("Suchbegriff").performTextReplacement("Zweiter Punischer Krieg")
+        waitFor("Warum endete ein Krieg")
+        open("Warum endete ein Krieg")
+        waitFor("Min. Lesezeit")
+        open("Zeitleiste")
+        waitFor("Hannibal überquert die Alpen")
+        shot("11-zeitleiste")
     }
 
     companion object {

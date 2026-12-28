@@ -43,6 +43,12 @@ class StartContentTest {
         assertTrue(c.rows.all { r -> r.right.sources.all { it in setOf("P1", "P2") } })
     }
 
+    @Test fun `jede Zeitleiste ist von ihrem Hauptartikel aus erreichbar`() {
+        val war = start.timelines.single { it.id == "zweiter-punischer-krieg-verlauf" }
+        assertTrue(war.events.any { it.articleId == "zweiter-punischer-krieg" })
+        start.timelines.forEach { t -> assertTrue(t.id, t.events.any { it.articleId != null }) }
+    }
+
     @Test fun `Punischer Krieg ist chronologisch geordnet`() {
         val events = start.timelines.single { it.id == "zweiter-punischer-krieg-verlauf" }.events
         assertEquals(listOf(-218, -216, -202, -201), events.shuffled().sortedBy { it.date }.map { it.date.year })

@@ -32,7 +32,9 @@ import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.text.style.Hyphens
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import de.wissensatlas.core.ComparisonCell
 import de.wissensatlas.core.ComparisonSide
 import de.wissensatlas.core.TimelineEvent
@@ -100,7 +102,11 @@ fun ComparisonScreen(id: String, nav: AppNav) {
 
 @Composable
 private fun SideTitle(side: ComparisonSide, modifier: Modifier) =
-    Text(side.label, modifier.semantics { heading() }, style = MaterialTheme.typography.headlineSmall)
+    Text(
+        side.label, modifier.semantics { heading() },
+        // Halbe Seitenbreite: „Misstrauensvotum“ soll ganz bleiben, längere Wörter bekommen einen Trennstrich.
+        style = MaterialTheme.typography.headlineSmall.copy(fontSize = 18.sp, lineHeight = 23.sp, hyphens = Hyphens.Auto),
+    )
 
 @Composable
 private fun Cell(cell: ComparisonCell, label: String, showLabel: Boolean, modifier: Modifier = Modifier, onSource: (String) -> Unit) {

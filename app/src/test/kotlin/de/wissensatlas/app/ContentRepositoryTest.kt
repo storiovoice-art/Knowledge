@@ -96,7 +96,7 @@ class ContentRepositoryTest {
     @Test fun `App-Neustart überschreibt keinen neueren Stand`() = runBlocking {
         repo.import(TestSupport.update, ImportOrigin.FILE)
         // Neue App-Fassung mit älterem Inflationsartikel.
-        val bundled = TestSupport.startPackage().copy(contentVersion = 2)
+        val bundled = TestSupport.startPackage().let { it.copy(contentVersion = it.contentVersion + 1) }
         val check = repo.import(TestSupport.encode(bundled), ImportOrigin.APP) as ImportCheck.Accepted
         assertEquals(listOf("inflation"), check.plan.keptNewer.map { it.id })
         assertEquals(2, state { it.articles.getValue("inflation").revision == 2 }.articles.getValue("inflation").revision)
@@ -144,6 +144,9 @@ class ContentRepositoryTest {
         val state = state { it.heads.size > 18 }
         assertEquals(18, state.heads.count { it.id in TestSupport.startPackage().articles.map { a -> a.id } })
         assertEquals("minderheitsregierung", repo.search.search(state.heads, "Minderheitsregierung", ArticleFilter()).hits.first().id)
+        // „Rom“ trennt Republik und Kaiserzeit, sobald es beide Einträge gibt.
+        val rome = repo.search.search(state.heads, "Rom", ArticleFilter()).hits.take(2).map { it.id }.toSet()
+        assertEquals(setOf("roemische-republik", "prinzipat"), rome)
         assertTrue(state.comparisonsOf("koalition").isNotEmpty())
         assertTrue(state.articles.getValue("koalition").summary.first().sources.all { it in state.sources })
         assertEquals(listOf("vertrauensfrage"), personal.dao.bookmarks().first().map { it.articleId })

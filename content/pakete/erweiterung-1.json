@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "packageId": "erweiterung-1",
-  "contentVersion": 1,
+  "contentVersion": 2,
   "title": "Erweiterung 1",
   "description": "Elf neue Artikel als Vorschlag zur Prüfung: Wie politische Macht wechselt, Vom Stadtstaat zum Kaiserreich, dazu Plattentektonik, Zellteilung, Perspektive in der Malerei und englische Zeitungssprache.",
   "language": "de",
@@ -967,7 +967,7 @@
     },
     {
       "id": "prinzipat",
-      "revision": 1,
+      "revision": 2,
       "title": "Prinzipat",
       "question": "War Rom nach 27 v. Chr. noch eine Republik?",
       "type": "begriff",
@@ -1036,6 +1036,8 @@
         }
       ],
       "aliases": [
+        "Rom",
+        "Kaiserzeit",
         "Principat",
         "Princeps",
         "Römische Kaiserzeit"

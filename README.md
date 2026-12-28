@@ -8,7 +8,7 @@ Was fertig, getestet und offen ist, steht in [STATUS.md](STATUS.md).
 
 **App installieren**
 
-1. Öffne im Handybrowser die [Actions-Übersicht](https://github.com/storiovoice-art/Knowledge/actions/workflows/android.yml) und melde dich bei GitHub an. Ohne Anmeldung lässt sich nichts herunterladen.
+1. Öffne im Handybrowser die [Actions-Übersicht](https://github.com/storiovoice-art/Knowledge/actions) und melde dich bei GitHub an. Ohne Anmeldung lässt sich nichts herunterladen.
 2. Tippe auf den obersten Lauf mit grünem Haken.
 3. Scrolle zu **Artifacts** und tippe auf **Wissensatlas-APK**. Falls der Bereich fehlt, schalte im Browsermenü „Desktopwebsite“ ein.
 4. Öffne die ZIP-Datei in deiner Dateien-App und entpacke sie.
